@@ -1,0 +1,77 @@
+﻿Libfix,Language,Domain,Tokens,Distinct types,Sample singleton types
+gate,EN,Business — corporate misconduct,39,9,8
+gate,EN,Corruption — public funds and procurement,15,9,6
+gate,EN,Culture — entertainment and celebrities,24,19,15
+gate,EN,Economics — finance and taxation,5,4,3
+gate,EN,Education — academia and plagiarism,2,2,2
+gate,EN,Environment — climate and ecology,5,5,5
+gate,EN,Healthcare — public health and medicine,3,3,3
+gate,EN,Media — disinformation and conspiracies,53,5,4
+gate,EN,Media — journalism and reporting,44,18,9
+gate,EN,Military — defence and conflict,13,6,5
+gate,EN,Online culture — communities and harassment,144,8,6
+gate,EN,Other — identifiable controversy,2,2,2
+gate,EN,Politics — elections and campaigns,109,13,10
+gate,EN,Politics — governance and public office,139,67,46
+gate,EN,Politics — international relations,28,6,4
+gate,EN,Politics — personal and ethical conduct,14,10,6
+gate,EN,Religion — institutions and beliefs,1,1,1
+gate,EN,Science — research and evidence,87,9,7
+gate,EN,Security — intelligence and surveillance,35,5,4
+gate,EN,Society — social and civil issues,8,7,6
+gate,EN,Sports — competition and governance,59,29,24
+gate,EN,Technology — products and platforms,24,9,4
+gate,EN,Unclear — evidence insufficient,5,5,5
+gate,UA,Business — corporate misconduct,287,4,3
+gate,UA,Corruption — public funds and procurement,55,14,5
+gate,UA,Culture — entertainment and celebrities,19,5,3
+gate,UA,Economics — finance and taxation,65,8,4
+gate,UA,Education — academia and plagiarism,203,8,5
+gate,UA,Energy — gas supply and contracts,5,1,0
+gate,UA,Environment — climate and ecology,9,5,4
+gate,UA,Healthcare — public health and medicine,4,3,2
+gate,UA,Media — disinformation and conspiracies,65,8,2
+gate,UA,Media — journalism and reporting,21,9,8
+gate,UA,Military — defence and conflict,54,4,1
+gate,UA,Online culture — communities and harassment,16,2,1
+gate,UA,Politics — elections and campaigns,85,6,3
+gate,UA,Politics — governance and public office,273,89,43
+gate,UA,Politics — international relations,166,12,3
+gate,UA,Politics — personal and ethical conduct,23,5,1
+gate,UA,Science — research and evidence,52,1,0
+gate,UA,Security — intelligence and surveillance,887,18,10
+gate,UA,Society — social and civil issues,11,7,5
+gate,UA,Sports — competition and governance,43,22,15
+gate,UA,Technology — products and platforms,18,9,6
+holic,EN,Economics / Finance,6,5,3
+holic,EN,Education / Knowledge,9,7,5
+holic,EN,Environment / Sustainability,1,1,1
+holic,EN,Fashion / Beauty,46,26,19
+holic,EN,Food / Drink,358,59,35
+holic,EN,Health / Psychology,52,23,21
+holic,EN,Hobbies / Crafts,121,89,69
+holic,EN,Media / Culture,157,83,65
+holic,EN,Other,17,12,8
+holic,EN,Politics / Public affairs,5,4,3
+holic,EN,Relationships / Sexuality,29,10,6
+holic,EN,Shopping / Consumerism,259,12,9
+holic,EN,Sports / Fitness,30,20,14
+holic,EN,Technology / Internet,61,45,35
+holic,EN,Travel / Tourism,15,8,4
+holic,EN,Work / Career,1972,9,7
+holic,UA,Economics / Finance,3,2,1
+holic,UA,Education / Knowledge,4,3,2
+holic,UA,Environment / Sustainability,2,1,0
+holic,UA,Fashion / Beauty,42,4,2
+holic,UA,Food / Drink,71,9,5
+holic,UA,Health / Psychology,23,7,5
+holic,UA,Hobbies / Crafts,18,6,4
+holic,UA,Media / Culture,27,10,3
+holic,UA,Other,1,1,1
+holic,UA,Politics / Public affairs,12,6,5
+holic,UA,Relationships / Sexuality,97,3,2
+holic,UA,Shopping / Consumerism,938,2,0
+holic,UA,Sports / Fitness,7,5,4
+holic,UA,Technology / Internet,38,16,10
+holic,UA,Travel / Tourism,6,4,2
+holic,UA,Work / Career,2945,6,1

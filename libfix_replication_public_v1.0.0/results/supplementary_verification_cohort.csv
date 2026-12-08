@@ -1,0 +1,167 @@
+﻿Libfix,Normalised form,Batch finding,Mapped candidate retrieved (1=yes)
+gate,амеріканогейт,Different contexts / broader alternatives,1
+gate,арахаміягейт,No retrieved mapped candidate,0
+gate,артекгейт,No retrieved mapped candidate,0
+gate,артекпедофілгейт,No retrieved mapped candidate,0
+gate,баксогейт,No retrieved mapped candidate,0
+gate,бензингейт,No retrieved mapped candidate,0
+gate,бігусгейт,No retrieved mapped candidate,0
+gate,бірюковгейт,No retrieved mapped candidate,0
+gate,букмекергейт,No retrieved mapped candidate,0
+gate,бульбагейт,No retrieved mapped candidate,0
+gate,буратіногейт,No retrieved mapped candidate,0
+gate,вагнергейт,Same referent identified,1
+gate,висоцькогейт,No retrieved mapped candidate,0
+gate,ворушилінгейт,No retrieved mapped candidate,0
+gate,врадіївкгейт,No retrieved mapped candidate,0
+gate,газгейт,Different contexts / noise,1
+gate,гангангейт,No retrieved mapped candidate,0
+gate,гарбатагейт,No retrieved mapped candidate,0
+gate,гладковськийгейт,No retrieved mapped candidate,0
+gate,гонгадзегейт,Same referent identified,1
+gate,гонтаревагейт,No retrieved mapped candidate,0
+gate,гончарукгейт,No retrieved mapped candidate,0
+gate,гримчакгейт,No retrieved mapped candidate,0
+gate,грипогейт,No retrieved mapped candidate,0
+gate,гужвогейт,No retrieved mapped candidate,0
+gate,дедишингейт,No retrieved mapped candidate,0
+gate,деркачгейт,No retrieved mapped candidate,0
+gate,дисергейт,Potential same phenomenon,1
+gate,дивангейт,No retrieved mapped candidate,0
+gate,дідусьгейт,No retrieved mapped candidate,0
+gate,діскантгейт,No retrieved mapped candidate,0
+gate,довганичгейт,No retrieved mapped candidate,0
+gate,ескадронгейт,No retrieved mapped candidate,0
+gate,єрмакогейт,No retrieved mapped candidate,0
+gate,жужагейт,No retrieved mapped candidate,0
+gate,згорангейт,No retrieved mapped candidate,0
+gate,імпічментгейт,Mixed referents / possible overlap,1
+gate,іракгейт,Same referent identified; mixed contexts,1
+gate,керамгейт,No retrieved mapped candidate,0
+gate,кириленкогейт,No retrieved mapped candidate,0
+gate,кіндергейт,Different referents / noise,1
+gate,кнопкогейт,No retrieved mapped candidate,0
+gate,коаліцгейт,No retrieved mapped candidate,0
+gate,кобзонгейт,No retrieved mapped candidate,0
+gate,ковельгейт,No retrieved mapped candidate,0
+gate,ковідгейт,Different contexts / broader alternatives,1
+gate,козингейт,No retrieved mapped candidate,0
+gate,кольчугагейт,No retrieved mapped candidate,0
+gate,корівгейт,Different referents / noise,1
+gate,краватгейт,No retrieved mapped candidate,0
+gate,криворіжгейт,No retrieved mapped candidate,0
+gate,кримгейт,No retrieved mapped candidate,0
+gate,кумогейт,No retrieved mapped candidate,0
+gate,курченкогейт,No retrieved mapped candidate,0
+gate,кучмагейт,Same referent identified,1
+gate,лазаренкогейт,No retrieved mapped candidate,0
+gate,ленґвіджгейт,No retrieved mapped candidate,0
+gate,лещенкогейт,No retrieved mapped candidate,0
+gate,луценкогейт,No retrieved mapped candidate,0
+gate,лучігейт,No retrieved mapped candidate,0
+gate,маріупольгейт,No retrieved mapped candidate,0
+gate,маскигейт,Different referents,1
+gate,матусягейт,No retrieved mapped candidate,0
+gate,мірандагейт,No retrieved mapped candidate,0
+gate,міхогейт,No retrieved mapped candidate,0
+gate,мішагейт,No retrieved mapped candidate,0
+gate,мліївгейт,No retrieved mapped candidate,0
+gate,морозгейт,No retrieved mapped candidate,0
+gate,назявогейт,No retrieved mapped candidate,0
+gate,націгейт,No retrieved mapped candidate,0
+gate,немирагейт,No retrieved mapped candidate,0
+gate,нефьодовнегейт,No retrieved mapped candidate,0
+gate,нуландгейт,Same referent identified,1
+gate,оаскгейт,No retrieved mapped candidate,0
+gate,оборонгейт,No retrieved mapped candidate,0
+gate,олів'єгейт,No retrieved mapped candidate,0
+gate,олійникгейт,No retrieved mapped candidate,0
+gate,онищенкогейт,No retrieved mapped candidate,0
+gate,офісгейт,No retrieved mapped candidate,0
+gate,офшоргейт,Possible shared event / intermediary,1
+gate,ошфоргейт,Possible shared event / intermediary,1
+gate,павелкогейт,No retrieved mapped candidate,0
+gate,паланокгейт,No retrieved mapped candidate,0
+gate,педогейт,Different referents in inspected contexts,1
+gate,педофілгейт,Different referents / broader alternatives,1
+gate,перепискагейт,No retrieved mapped candidate,0
+gate,підласагейт,No retrieved mapped candidate,0
+gate,повіягейт,No retrieved mapped candidate,0
+gate,полторакогейт,No retrieved mapped candidate,0
+gate,порошенкогейт,No retrieved mapped candidate,0
+gate,порошенкомінігейт,No retrieved mapped candidate,0
+gate,потоцькагейт,No retrieved mapped candidate,0
+gate,преміксгейт,No retrieved mapped candidate,0
+gate,робертокарлосібанангейт,No retrieved mapped candidate,0
+gate,рошенгейт,No retrieved mapped candidate,0
+gate,савченкогейт,No retrieved mapped candidate,0
+gate,садогейт,No retrieved mapped candidate,0
+gate,свинарчукгейт,No retrieved mapped candidate,0
+gate,свиногейт,No retrieved mapped candidate,0
+gate,свінарчукгейт,No retrieved mapped candidate,0
+gate,семанівгейт,No retrieved mapped candidate,0
+gate,слюсаргейт,No retrieved mapped candidate,0
+gate,стеценкогейт,No retrieved mapped candidate,0
+gate,суркісогейт,No retrieved mapped candidate,0
+gate,сушкогейт,No retrieved mapped candidate,0
+gate,табачникгейт,No retrieved mapped candidate,0
+gate,таблицягейт,No retrieved mapped candidate,0
+gate,тайпгейт,No retrieved mapped candidate,0
+gate,тарифогейт,No retrieved mapped candidate,0
+gate,татаровгейт,No retrieved mapped candidate,0
+gate,телеграмгейт,Different referents in inspected contexts,1
+gate,телепулгейт,No retrieved mapped candidate,0
+gate,темникгейт,No retrieved mapped candidate,0
+gate,тендергейт,Different referents / noise,1
+gate,трухінгейт,No retrieved mapped candidate,0
+gate,тушкогейт,No retrieved mapped candidate,0
+gate,указогейт,No retrieved mapped candidate,0
+gate,укроборонпромгейт,No retrieved mapped candidate,0
+gate,урядгейт,No retrieved mapped candidate,0
+gate,фаїнагейт,No retrieved mapped candidate,0
+gate,фейсбукгейт,"Potential shared theme, unclear referent",1
+gate,фірташгейт,No retrieved mapped candidate,0
+gate,фокінгейт,No retrieved mapped candidate,0
+gate,халімонгейт,No retrieved mapped candidate,0
+gate,хмільникгейт,No retrieved mapped candidate,0
+gate,худльовогейт,No retrieved mapped candidate,0
+gate,чайлдгейт,No retrieved mapped candidate,0
+gate,ширкагейт,No retrieved mapped candidate,0
+gate,ширкогейт,No retrieved mapped candidate,0
+gate,шпилівіллігейт,No retrieved mapped candidate,0
+gate,шпротигейт,No retrieved mapped candidate,0
+gate,шульгейт,No retrieved mapped candidate,0
+gate,шульцгейт,No retrieved mapped candidate,0
+gate,юзікгейт,No retrieved mapped candidate,0
+gate,юлягейт,No retrieved mapped candidate,0
+gate,ющгейт,No retrieved mapped candidate,0
+gate,яноковичгейт,No retrieved mapped candidate,0
+gate,boeingmaxгейт,No retrieved mapped candidate,0
+holic,інтернетоголік,Candidate retrieved,1
+holic,творчоголік,Candidate retrieved,1
+holic,владоголік,Candidate retrieved,1
+holic,кавоголік,Candidate retrieved,1
+holic,результатоголік,Candidate retrieved,1
+holic,трансфероголік,No mapped candidate retrieved,0
+holic,інфоголік,Candidate retrieved,1
+holic,звукоголік,Candidate retrieved,1
+holic,комп'ютероголік,Candidate retrieved,1
+holic,кіноголік,Candidate retrieved,1
+holic,мандроголік,Candidate retrieved,1
+holic,блокнотоголік,Candidate retrieved,1
+holic,бігоголік,Candidate retrieved,1
+holic,більшоголік,Candidate retrieved,1
+holic,гороголік,No mapped candidate retrieved,0
+holic,державоголік,No mapped candidate retrieved,0
+holic,економголік,Candidate retrieved,1
+holic,космоголік,Candidate retrieved,1
+holic,папероголік,Candidate retrieved,1
+holic,подорожоголік,Candidate retrieved,1
+holic,робоголік,Candidate retrieved,1
+holic,розмовоголік,Candidate retrieved,1
+holic,уколаголік,No mapped candidate retrieved,0
+holic,фантастоголік,Candidate retrieved,1
+holic,ципоголік,No mapped candidate retrieved,0
+holic,шапоголік,Candidate retrieved,1
+holic,шизо-росо-шовіголік,No mapped candidate retrieved,0
+holic,шумоголік,Candidate retrieved,1

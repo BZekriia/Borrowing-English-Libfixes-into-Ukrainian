@@ -1,0 +1,5 @@
+﻿Libfix,Language,N,Matched m,Observed substantive domains,Mean matched domains,2.5 percentile,97.5 percentile,Exact expected domains,Residual tokens
+gate,EN,858,858,21,21,21.0,21.0,21,7
+gate,UA,2361,858,21,20.7008,20.0,21.0,20.7066,0
+holic,EN,3138,3138,15,15,15.0,15.0,15,17
+holic,UA,4234,3138,15,14.9142,14.0,15.0,14.9109,1

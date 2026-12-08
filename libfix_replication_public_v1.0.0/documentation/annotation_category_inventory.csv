@@ -1,0 +1,229 @@
+﻿Libfix,Language,Dimension,Category
+gate,EN,Grammatical base,Adjective
+gate,EN,Grammatical base,Noun — common
+gate,EN,Grammatical base,Noun — proper
+gate,EN,Grammatical base,Other — bound form
+gate,EN,Grammatical base,Other — multiple base
+gate,EN,Grammatical base,Verb
+gate,EN,Base referent,Anthroponym — given name
+gate,EN,Base referent,Anthroponym — nickname
+gate,EN,Base referent,Anthroponym — surname
+gate,EN,Base referent,Appellative — abstract concept/field
+gate,EN,Base referent,Appellative — activity/event
+gate,EN,Base referent,Appellative — animal/natural entity
+gate,EN,Base referent,Appellative — object/material
+gate,EN,Base referent,Appellative — person/social role
+gate,EN,Base referent,Ergonym — company/brand
+gate,EN,Base referent,Ergonym — government institution
+gate,EN,Base referent,Ergonym — media/platform
+gate,EN,Base referent,Ergonym — other organisation
+gate,EN,Base referent,Ergonym — sports club/team
+gate,EN,Base referent,Named entity — event/document
+gate,EN,Base referent,Named entity — fictional/media title
+gate,EN,Base referent,Named entity — other named entity
+gate,EN,Base referent,Named entity — product/model
+gate,EN,Base referent,Other base — adjective
+gate,EN,Base referent,Other base — bound form
+gate,EN,Base referent,Other base — multiple base
+gate,EN,Base referent,Other base — verb
+gate,EN,Base referent,Toponym — city/locality
+gate,EN,Base referent,Toponym — country
+gate,EN,Base referent,Toponym — landmark/site
+gate,EN,Base referent,Toponym — region/natural feature
+gate,EN,Base referent,Unclear — referent
+gate,EN,Semantic domain,Business — corporate misconduct
+gate,EN,Semantic domain,Corruption — public funds and procurement
+gate,EN,Semantic domain,Culture — entertainment and celebrities
+gate,EN,Semantic domain,Economics — finance and taxation
+gate,EN,Semantic domain,Education — academia and plagiarism
+gate,EN,Semantic domain,Environment — climate and ecology
+gate,EN,Semantic domain,Healthcare — public health and medicine
+gate,EN,Semantic domain,Media — disinformation and conspiracies
+gate,EN,Semantic domain,Media — journalism and reporting
+gate,EN,Semantic domain,Military — defence and conflict
+gate,EN,Semantic domain,Online culture — communities and harassment
+gate,EN,Semantic domain,Other — identifiable controversy
+gate,EN,Semantic domain,Politics — elections and campaigns
+gate,EN,Semantic domain,Politics — governance and public office
+gate,EN,Semantic domain,Politics — international relations
+gate,EN,Semantic domain,Politics — personal and ethical conduct
+gate,EN,Semantic domain,Religion — institutions and beliefs
+gate,EN,Semantic domain,Science — research and evidence
+gate,EN,Semantic domain,Security — intelligence and surveillance
+gate,EN,Semantic domain,Society — social and civil issues
+gate,EN,Semantic domain,Sports — competition and governance
+gate,EN,Semantic domain,Technology — products and platforms
+gate,EN,Semantic domain,Unclear — evidence insufficient
+gate,UA,Grammatical base,Adjective
+gate,UA,Grammatical base,Noun — common
+gate,UA,Grammatical base,Noun — proper
+gate,UA,Grammatical base,Other — bound form
+gate,UA,Grammatical base,Other — multiple base
+gate,UA,Grammatical base,Unclear
+gate,UA,Grammatical base,Verb
+gate,UA,Base referent,Anthroponym — given name
+gate,UA,Base referent,Anthroponym — nickname
+gate,UA,Base referent,Anthroponym — shortened surname
+gate,UA,Base referent,Anthroponym — surname
+gate,UA,Base referent,Anthroponym — unspecified
+gate,UA,Base referent,Appellative — abstract concept/field
+gate,UA,Base referent,Appellative — activity/event
+gate,UA,Base referent,Appellative — animal/natural entity
+gate,UA,Base referent,Appellative — object/material
+gate,UA,Base referent,Appellative — person/social role
+gate,UA,Base referent,Ergonym — company/brand
+gate,UA,Base referent,Ergonym — government institution
+gate,UA,Base referent,Ergonym — media/platform
+gate,UA,Base referent,Ergonym — other organisation
+gate,UA,Base referent,Ergonym — sports club/team
+gate,UA,Base referent,Named entity — event/document
+gate,UA,Base referent,Named entity — fictional/media title
+gate,UA,Base referent,Named entity — product/model
+gate,UA,Base referent,Named entity — programme/project
+gate,UA,Base referent,Other base — adjective
+gate,UA,Base referent,Other base — bound form
+gate,UA,Base referent,Other base — multiple base
+gate,UA,Base referent,Other base — verb
+gate,UA,Base referent,Toponym — city/locality
+gate,UA,Base referent,Toponym — country
+gate,UA,Base referent,Toponym — landmark/site
+gate,UA,Base referent,Toponym — region/natural feature
+gate,UA,Base referent,Unclear — referent
+gate,UA,Semantic domain,Business — corporate misconduct
+gate,UA,Semantic domain,Corruption — public funds and procurement
+gate,UA,Semantic domain,Culture — entertainment and celebrities
+gate,UA,Semantic domain,Economics — finance and taxation
+gate,UA,Semantic domain,Education — academia and plagiarism
+gate,UA,Semantic domain,Energy — gas supply and contracts
+gate,UA,Semantic domain,Environment — climate and ecology
+gate,UA,Semantic domain,Healthcare — public health and medicine
+gate,UA,Semantic domain,Media — disinformation and conspiracies
+gate,UA,Semantic domain,Media — journalism and reporting
+gate,UA,Semantic domain,Military — defence and conflict
+gate,UA,Semantic domain,Online culture — communities and harassment
+gate,UA,Semantic domain,Politics — elections and campaigns
+gate,UA,Semantic domain,Politics — governance and public office
+gate,UA,Semantic domain,Politics — international relations
+gate,UA,Semantic domain,Politics — personal and ethical conduct
+gate,UA,Semantic domain,Science — research and evidence
+gate,UA,Semantic domain,Security — intelligence and surveillance
+gate,UA,Semantic domain,Society — social and civil issues
+gate,UA,Semantic domain,Sports — competition and governance
+gate,UA,Semantic domain,Technology — products and platforms
+gate,UA,Formation status,Likely Ukrainian innovation
+gate,UA,Formation status,Likely adapted borrowing
+gate,UA,Formation status,Translation / calque
+gate,UA,Formation status,Transliteration / adapted borrowing
+gate,UA,Formation status,Ukrainian innovation
+gate,UA,Formation status,Uncertain
+holic,EN,Grammatical base,Adjective
+holic,EN,Grammatical base,Noun — common
+holic,EN,Grammatical base,Noun — proper
+holic,EN,Grammatical base,Other — bound form
+holic,EN,Grammatical base,Other — multiple base
+holic,EN,Grammatical base,Verb
+holic,EN,Base referent,Anthroponym — full name
+holic,EN,Base referent,Anthroponym — given name
+holic,EN,Base referent,Anthroponym — nickname
+holic,EN,Base referent,Anthroponym — shortened surname
+holic,EN,Base referent,Anthroponym — surname
+holic,EN,Base referent,Appellative — abstract concept/field
+holic,EN,Base referent,Appellative — activity/event
+holic,EN,Base referent,Appellative — animal/natural entity
+holic,EN,Base referent,Appellative — object/material
+holic,EN,Base referent,Appellative — person/social role
+holic,EN,Base referent,Appellative — place/environment
+holic,EN,Base referent,Ergonym — company/brand
+holic,EN,Base referent,Ergonym — media/platform
+holic,EN,Base referent,Named entity — event/document
+holic,EN,Base referent,Named entity — fictional/media title
+holic,EN,Base referent,Named entity — other named entity
+holic,EN,Base referent,Named entity — product/model
+holic,EN,Base referent,Other base — adjective
+holic,EN,Base referent,Other base — bound form
+holic,EN,Base referent,Other base — multiple base
+holic,EN,Base referent,Other base — verb
+holic,EN,Base referent,Toponym — city/locality
+holic,EN,Base referent,Toponym — country
+holic,EN,Base referent,Toponym — landmark/site
+holic,EN,Base referent,Toponym — region/natural feature
+holic,EN,Base referent,Unclear — referent
+holic,EN,Semantic domain,Economics / Finance
+holic,EN,Semantic domain,Education / Knowledge
+holic,EN,Semantic domain,Environment / Sustainability
+holic,EN,Semantic domain,Fashion / Beauty
+holic,EN,Semantic domain,Food / Drink
+holic,EN,Semantic domain,Health / Psychology
+holic,EN,Semantic domain,Hobbies / Crafts
+holic,EN,Semantic domain,Media / Culture
+holic,EN,Semantic domain,Other
+holic,EN,Semantic domain,Politics / Public affairs
+holic,EN,Semantic domain,Relationships / Sexuality
+holic,EN,Semantic domain,Shopping / Consumerism
+holic,EN,Semantic domain,Sports / Fitness
+holic,EN,Semantic domain,Technology / Internet
+holic,EN,Semantic domain,Travel / Tourism
+holic,EN,Semantic domain,Work / Career
+holic,EN,Semantic base,Abstract concept / value / state
+holic,EN,Semantic base,Activity / behaviour
+holic,EN,Semantic base,Animal / plant / other creature
+holic,EN,Semantic base,Media / content / information
+holic,EN,Semantic base,Object / product
+holic,EN,Semantic base,Person / social role
+holic,EN,Semantic base,Place / environment
+holic,EN,Semantic base,Proper-name entity / brand
+holic,EN,Semantic base,Substance / material
+holic,EN,Semantic base,Technology / platform
+holic,EN,Semantic base,Unclear / other
+holic,UA,Grammatical base,Adjective
+holic,UA,Grammatical base,Noun — common
+holic,UA,Grammatical base,Noun — proper
+holic,UA,Grammatical base,Other — bound form
+holic,UA,Grammatical base,Other — multiple base
+holic,UA,Grammatical base,Unclear
+holic,UA,Grammatical base,Verb
+holic,UA,Base referent,Appellative — abstract concept/field
+holic,UA,Base referent,Appellative — activity/event
+holic,UA,Base referent,Appellative — object/material
+holic,UA,Base referent,Appellative — person/social role
+holic,UA,Base referent,Appellative — place/environment
+holic,UA,Base referent,Ergonym — media/platform
+holic,UA,Base referent,Named entity — product/model
+holic,UA,Base referent,Named entity — programme/project
+holic,UA,Base referent,Other base — adjective
+holic,UA,Base referent,Other base — bound form
+holic,UA,Base referent,Other base — multiple base
+holic,UA,Base referent,Other base — verb
+holic,UA,Base referent,Unclear — referent
+holic,UA,Semantic domain,Economics / Finance
+holic,UA,Semantic domain,Education / Knowledge
+holic,UA,Semantic domain,Environment / Sustainability
+holic,UA,Semantic domain,Fashion / Beauty
+holic,UA,Semantic domain,Food / Drink
+holic,UA,Semantic domain,Health / Psychology
+holic,UA,Semantic domain,Hobbies / Crafts
+holic,UA,Semantic domain,Media / Culture
+holic,UA,Semantic domain,Other
+holic,UA,Semantic domain,Politics / Public affairs
+holic,UA,Semantic domain,Relationships / Sexuality
+holic,UA,Semantic domain,Shopping / Consumerism
+holic,UA,Semantic domain,Sports / Fitness
+holic,UA,Semantic domain,Technology / Internet
+holic,UA,Semantic domain,Travel / Tourism
+holic,UA,Semantic domain,Work / Career
+holic,UA,Semantic base,Abstract concept / value / state
+holic,UA,Semantic base,Activity / behaviour
+holic,UA,Semantic base,Media / content / information
+holic,UA,Semantic base,Object / product
+holic,UA,Semantic base,Person / social role
+holic,UA,Semantic base,Place / environment
+holic,UA,Semantic base,Proper-name entity / brand
+holic,UA,Semantic base,Substance / material
+holic,UA,Semantic base,Technology / platform
+holic,UA,Semantic base,Unclear / other
+holic,UA,Formation status,Likely Ukrainian innovation
+holic,UA,Formation status,Likely adapted borrowing
+holic,UA,Formation status,Translation / calque
+holic,UA,Formation status,Transliteration / adapted borrowing
+holic,UA,Formation status,Ukrainian innovation
+holic,UA,Formation status,Uncertain

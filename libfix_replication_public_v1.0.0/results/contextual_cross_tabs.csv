@@ -1,0 +1,807 @@
+﻿Libfix,Language,Dimension 1,Category 1,Dimension 2,Category 2,Tokens,Distinct types
+gate,EN,Grammatical base,Adjective,Semantic domain,Culture — entertainment and celebrities,2,1
+gate,EN,Grammatical base,Adjective,Semantic domain,Science — research and evidence,1,1
+gate,EN,Grammatical base,Noun — common,Semantic domain,Business — corporate misconduct,36,6
+gate,EN,Grammatical base,Noun — common,Semantic domain,Corruption — public funds and procurement,12,7
+gate,EN,Grammatical base,Noun — common,Semantic domain,Culture — entertainment and celebrities,20,16
+gate,EN,Grammatical base,Noun — common,Semantic domain,Economics — finance and taxation,5,4
+gate,EN,Grammatical base,Noun — common,Semantic domain,Environment — climate and ecology,2,2
+gate,EN,Grammatical base,Noun — common,Semantic domain,Healthcare — public health and medicine,3,3
+gate,EN,Grammatical base,Noun — common,Semantic domain,Media — disinformation and conspiracies,49,1
+gate,EN,Grammatical base,Noun — common,Semantic domain,Media — journalism and reporting,16,6
+gate,EN,Grammatical base,Noun — common,Semantic domain,Military — defence and conflict,3,3
+gate,EN,Grammatical base,Noun — common,Semantic domain,Online culture — communities and harassment,143,7
+gate,EN,Grammatical base,Noun — common,Semantic domain,Other — identifiable controversy,2,2
+gate,EN,Grammatical base,Noun — common,Semantic domain,Politics — elections and campaigns,6,5
+gate,EN,Grammatical base,Noun — common,Semantic domain,Politics — governance and public office,76,33
+gate,EN,Grammatical base,Noun — common,Semantic domain,Politics — international relations,21,1
+gate,EN,Grammatical base,Noun — common,Semantic domain,Politics — personal and ethical conduct,13,9
+gate,EN,Grammatical base,Noun — common,Semantic domain,Science — research and evidence,84,6
+gate,EN,Grammatical base,Noun — common,Semantic domain,Security — intelligence and surveillance,33,3
+gate,EN,Grammatical base,Noun — common,Semantic domain,Society — social and civil issues,8,7
+gate,EN,Grammatical base,Noun — common,Semantic domain,Sports — competition and governance,25,18
+gate,EN,Grammatical base,Noun — common,Semantic domain,Technology — products and platforms,15,6
+gate,EN,Grammatical base,Noun — common,Semantic domain,Unclear — evidence insufficient,2,2
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Business — corporate misconduct,2,2
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Corruption — public funds and procurement,3,2
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Culture — entertainment and celebrities,1,1
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Education — academia and plagiarism,1,1
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Environment — climate and ecology,3,3
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Media — disinformation and conspiracies,4,4
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Media — journalism and reporting,28,12
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Military — defence and conflict,10,3
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Online culture — communities and harassment,1,1
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Politics — elections and campaigns,102,7
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Politics — governance and public office,63,34
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Politics — international relations,7,5
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Politics — personal and ethical conduct,1,1
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Religion — institutions and beliefs,1,1
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Science — research and evidence,1,1
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Security — intelligence and surveillance,1,1
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Sports — competition and governance,8,8
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Technology — products and platforms,1,1
+gate,EN,Grammatical base,Noun — proper,Semantic domain,Unclear — evidence insufficient,3,3
+gate,EN,Grammatical base,Other — bound form,Semantic domain,Education — academia and plagiarism,1,1
+gate,EN,Grammatical base,Other — bound form,Semantic domain,Politics — elections and campaigns,1,1
+gate,EN,Grammatical base,Other — multiple base,Semantic domain,Culture — entertainment and celebrities,1,1
+gate,EN,Grammatical base,Other — multiple base,Semantic domain,Science — research and evidence,1,1
+gate,EN,Grammatical base,Other — multiple base,Semantic domain,Security — intelligence and surveillance,1,1
+gate,EN,Grammatical base,Other — multiple base,Semantic domain,Sports — competition and governance,2,2
+gate,EN,Grammatical base,Verb,Semantic domain,Business — corporate misconduct,1,1
+gate,EN,Grammatical base,Verb,Semantic domain,Sports — competition and governance,24,1
+gate,EN,Grammatical base,Verb,Semantic domain,Technology — products and platforms,8,2
+gate,EN,Base referent,Anthroponym — given name,Semantic domain,Education — academia and plagiarism,1,1
+gate,EN,Base referent,Anthroponym — given name,Semantic domain,Media — journalism and reporting,3,3
+gate,EN,Base referent,Anthroponym — given name,Semantic domain,Politics — elections and campaigns,1,1
+gate,EN,Base referent,Anthroponym — given name,Semantic domain,Politics — governance and public office,6,6
+gate,EN,Base referent,Anthroponym — given name,Semantic domain,Politics — international relations,2,2
+gate,EN,Base referent,Anthroponym — nickname,Semantic domain,Media — disinformation and conspiracies,1,1
+gate,EN,Base referent,Anthroponym — nickname,Semantic domain,Politics — elections and campaigns,1,1
+gate,EN,Base referent,Anthroponym — nickname,Semantic domain,Politics — governance and public office,3,3
+gate,EN,Base referent,Anthroponym — nickname,Semantic domain,Politics — personal and ethical conduct,1,1
+gate,EN,Base referent,Anthroponym — surname,Semantic domain,Corruption — public funds and procurement,1,1
+gate,EN,Base referent,Anthroponym — surname,Semantic domain,Culture — entertainment and celebrities,1,1
+gate,EN,Base referent,Anthroponym — surname,Semantic domain,Environment — climate and ecology,1,1
+gate,EN,Base referent,Anthroponym — surname,Semantic domain,Media — journalism and reporting,17,4
+gate,EN,Base referent,Anthroponym — surname,Semantic domain,Politics — governance and public office,33,14
+gate,EN,Base referent,Anthroponym — surname,Semantic domain,Politics — international relations,2,2
+gate,EN,Base referent,Anthroponym — surname,Semantic domain,Religion — institutions and beliefs,1,1
+gate,EN,Base referent,Anthroponym — surname,Semantic domain,Sports — competition and governance,4,4
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Business — corporate misconduct,2,2
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Corruption — public funds and procurement,2,1
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Economics — finance and taxation,3,2
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Environment — climate and ecology,1,1
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Healthcare — public health and medicine,2,2
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Media — journalism and reporting,2,2
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Politics — governance and public office,11,7
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Politics — personal and ethical conduct,4,2
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Science — research and evidence,80,3
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Security — intelligence and surveillance,31,1
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Sports — competition and governance,6,3
+gate,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Technology — products and platforms,3,2
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Corruption — public funds and procurement,2,2
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Culture — entertainment and celebrities,3,2
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Environment — climate and ecology,1,1
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Online culture — communities and harassment,6,1
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Politics — elections and campaigns,3,2
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Politics — governance and public office,26,7
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Politics — personal and ethical conduct,3,2
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Science — research and evidence,1,1
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Security — intelligence and surveillance,2,2
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Society — social and civil issues,2,2
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Sports — competition and governance,9,7
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Technology — products and platforms,1,1
+gate,EN,Base referent,Appellative — activity/event,Semantic domain,Unclear — evidence insufficient,1,1
+gate,EN,Base referent,Appellative — animal/natural entity,Semantic domain,Politics — elections and campaigns,2,2
+gate,EN,Base referent,Appellative — animal/natural entity,Semantic domain,Politics — governance and public office,2,1
+gate,EN,Base referent,Appellative — animal/natural entity,Semantic domain,Science — research and evidence,1,1
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Business — corporate misconduct,33,3
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Corruption — public funds and procurement,7,3
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Culture — entertainment and celebrities,16,13
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Economics — finance and taxation,2,2
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Healthcare — public health and medicine,1,1
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Media — disinformation and conspiracies,49,1
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Media — journalism and reporting,2,1
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Military — defence and conflict,2,2
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Online culture — communities and harassment,4,4
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Other — identifiable controversy,2,2
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Politics — governance and public office,33,16
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Politics — international relations,21,1
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Politics — personal and ethical conduct,5,4
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Science — research and evidence,2,1
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Society — social and civil issues,6,5
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Sports — competition and governance,9,7
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Technology — products and platforms,11,3
+gate,EN,Base referent,Appellative — object/material,Semantic domain,Unclear — evidence insufficient,1,1
+gate,EN,Base referent,Appellative — person/social role,Semantic domain,Business — corporate misconduct,1,1
+gate,EN,Base referent,Appellative — person/social role,Semantic domain,Corruption — public funds and procurement,1,1
+gate,EN,Base referent,Appellative — person/social role,Semantic domain,Culture — entertainment and celebrities,1,1
+gate,EN,Base referent,Appellative — person/social role,Semantic domain,Media — journalism and reporting,11,3
+gate,EN,Base referent,Appellative — person/social role,Semantic domain,Online culture — communities and harassment,133,2
+gate,EN,Base referent,Appellative — person/social role,Semantic domain,Politics — elections and campaigns,2,2
+gate,EN,Base referent,Appellative — person/social role,Semantic domain,Politics — governance and public office,4,2
+gate,EN,Base referent,Appellative — person/social role,Semantic domain,Politics — personal and ethical conduct,1,1
+gate,EN,Base referent,Appellative — person/social role,Semantic domain,Sports — competition and governance,1,1
+gate,EN,Base referent,Ergonym — company/brand,Semantic domain,Business — corporate misconduct,2,2
+gate,EN,Base referent,Ergonym — company/brand,Semantic domain,Media — journalism and reporting,2,1
+gate,EN,Base referent,Ergonym — company/brand,Semantic domain,Politics — governance and public office,3,1
+gate,EN,Base referent,Ergonym — government institution,Semantic domain,Politics — governance and public office,1,1
+gate,EN,Base referent,Ergonym — government institution,Semantic domain,Security — intelligence and surveillance,1,1
+gate,EN,Base referent,Ergonym — media/platform,Semantic domain,Media — journalism and reporting,6,4
+gate,EN,Base referent,Ergonym — media/platform,Semantic domain,Military — defence and conflict,1,1
+gate,EN,Base referent,Ergonym — other organisation,Semantic domain,Politics — elections and campaigns,1,1
+gate,EN,Base referent,Ergonym — other organisation,Semantic domain,Science — research and evidence,1,1
+gate,EN,Base referent,Ergonym — sports club/team,Semantic domain,Sports — competition and governance,2,2
+gate,EN,Base referent,Named entity — event/document,Semantic domain,Politics — governance and public office,2,1
+gate,EN,Base referent,Named entity — fictional/media title,Semantic domain,Media — disinformation and conspiracies,2,2
+gate,EN,Base referent,Named entity — other named entity,Semantic domain,Politics — governance and public office,5,2
+gate,EN,Base referent,Named entity — product/model,Semantic domain,Unclear — evidence insufficient,1,1
+gate,EN,Base referent,Other base — adjective,Semantic domain,Culture — entertainment and celebrities,2,1
+gate,EN,Base referent,Other base — adjective,Semantic domain,Science — research and evidence,1,1
+gate,EN,Base referent,Other base — bound form,Semantic domain,Education — academia and plagiarism,1,1
+gate,EN,Base referent,Other base — multiple base,Semantic domain,Culture — entertainment and celebrities,1,1
+gate,EN,Base referent,Other base — multiple base,Semantic domain,Science — research and evidence,1,1
+gate,EN,Base referent,Other base — multiple base,Semantic domain,Security — intelligence and surveillance,1,1
+gate,EN,Base referent,Other base — multiple base,Semantic domain,Sports — competition and governance,2,2
+gate,EN,Base referent,Other base — verb,Semantic domain,Business — corporate misconduct,1,1
+gate,EN,Base referent,Other base — verb,Semantic domain,Media — journalism and reporting,1,1
+gate,EN,Base referent,Other base — verb,Semantic domain,Sports — competition and governance,24,1
+gate,EN,Base referent,Other base — verb,Semantic domain,Technology — products and platforms,8,2
+gate,EN,Base referent,Toponym — city/locality,Semantic domain,Politics — governance and public office,3,3
+gate,EN,Base referent,Toponym — country,Semantic domain,Corruption — public funds and procurement,2,1
+gate,EN,Base referent,Toponym — country,Semantic domain,Media — disinformation and conspiracies,1,1
+gate,EN,Base referent,Toponym — country,Semantic domain,Military — defence and conflict,8,1
+gate,EN,Base referent,Toponym — country,Semantic domain,Politics — elections and campaigns,98,3
+gate,EN,Base referent,Toponym — country,Semantic domain,Politics — governance and public office,7,3
+gate,EN,Base referent,Toponym — country,Semantic domain,Politics — international relations,3,1
+gate,EN,Base referent,Toponym — landmark/site,Semantic domain,Military — defence and conflict,2,2
+gate,EN,Base referent,Toponym — landmark/site,Semantic domain,Politics — elections and campaigns,1,1
+gate,EN,Base referent,Toponym — region/natural feature,Semantic domain,Environment — climate and ecology,1,1
+gate,EN,Base referent,Unclear — referent,Semantic domain,Environment — climate and ecology,1,1
+gate,EN,Base referent,Unclear — referent,Semantic domain,Online culture — communities and harassment,1,1
+gate,EN,Base referent,Unclear — referent,Semantic domain,Sports — competition and governance,2,2
+gate,EN,Base referent,Unclear — referent,Semantic domain,Technology — products and platforms,1,1
+gate,EN,Base referent,Unclear — referent,Semantic domain,Unclear — evidence insufficient,2,2
+gate,UA,Grammatical base,Adjective,Semantic domain,Politics — governance and public office,1,1
+gate,UA,Grammatical base,Adjective,Semantic domain,Sports — competition and governance,3,1
+gate,UA,Grammatical base,Noun — common,Semantic domain,Business — corporate misconduct,285,2
+gate,UA,Grammatical base,Noun — common,Semantic domain,Corruption — public funds and procurement,10,4
+gate,UA,Grammatical base,Noun — common,Semantic domain,Culture — entertainment and celebrities,2,2
+gate,UA,Grammatical base,Noun — common,Semantic domain,Economics — finance and taxation,11,2
+gate,UA,Grammatical base,Noun — common,Semantic domain,Education — academia and plagiarism,188,2
+gate,UA,Grammatical base,Noun — common,Semantic domain,Energy — gas supply and contracts,5,1
+gate,UA,Grammatical base,Noun — common,Semantic domain,Environment — climate and ecology,5,1
+gate,UA,Grammatical base,Noun — common,Semantic domain,Healthcare — public health and medicine,3,2
+gate,UA,Grammatical base,Noun — common,Semantic domain,Media — disinformation and conspiracies,49,3
+gate,UA,Grammatical base,Noun — common,Semantic domain,Media — journalism and reporting,14,2
+gate,UA,Grammatical base,Noun — common,Semantic domain,Online culture — communities and harassment,15,1
+gate,UA,Grammatical base,Noun — common,Semantic domain,Politics — elections and campaigns,4,3
+gate,UA,Grammatical base,Noun — common,Semantic domain,Politics — governance and public office,56,31
+gate,UA,Grammatical base,Noun — common,Semantic domain,Politics — international relations,29,4
+gate,UA,Grammatical base,Noun — common,Semantic domain,Politics — personal and ethical conduct,8,2
+gate,UA,Grammatical base,Noun — common,Semantic domain,Science — research and evidence,52,1
+gate,UA,Grammatical base,Noun — common,Semantic domain,Security — intelligence and surveillance,21,6
+gate,UA,Grammatical base,Noun — common,Semantic domain,Society — social and civil issues,6,4
+gate,UA,Grammatical base,Noun — common,Semantic domain,Sports — competition and governance,8,7
+gate,UA,Grammatical base,Noun — common,Semantic domain,Technology — products and platforms,13,5
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Business — corporate misconduct,2,2
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Corruption — public funds and procurement,45,10
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Culture — entertainment and celebrities,17,3
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Economics — finance and taxation,54,6
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Education — academia and plagiarism,15,6
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Environment — climate and ecology,4,4
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Healthcare — public health and medicine,1,1
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Media — disinformation and conspiracies,16,5
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Media — journalism and reporting,6,6
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Military — defence and conflict,54,4
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Online culture — communities and harassment,1,1
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Politics — elections and campaigns,81,3
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Politics — governance and public office,212,53
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Politics — international relations,135,7
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Politics — personal and ethical conduct,15,3
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Security — intelligence and surveillance,866,12
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Society — social and civil issues,4,2
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Sports — competition and governance,31,13
+gate,UA,Grammatical base,Noun — proper,Semantic domain,Technology — products and platforms,3,3
+gate,UA,Grammatical base,Other — bound form,Semantic domain,Politics — governance and public office,1,1
+gate,UA,Grammatical base,Other — bound form,Semantic domain,Politics — international relations,2,1
+gate,UA,Grammatical base,Other — multiple base,Semantic domain,Politics — governance and public office,2,2
+gate,UA,Grammatical base,Other — multiple base,Semantic domain,Society — social and civil issues,1,1
+gate,UA,Grammatical base,Other — multiple base,Semantic domain,Sports — competition and governance,1,1
+gate,UA,Grammatical base,Unclear,Semantic domain,Politics — governance and public office,1,1
+gate,UA,Grammatical base,Verb,Semantic domain,Media — journalism and reporting,1,1
+gate,UA,Grammatical base,Verb,Semantic domain,Technology — products and platforms,2,1
+gate,UA,Base referent,Anthroponym — given name,Semantic domain,Education — academia and plagiarism,3,1
+gate,UA,Base referent,Anthroponym — given name,Semantic domain,Environment — climate and ecology,1,1
+gate,UA,Base referent,Anthroponym — given name,Semantic domain,Politics — governance and public office,15,6
+gate,UA,Base referent,Anthroponym — given name,Semantic domain,Politics — personal and ethical conduct,12,2
+gate,UA,Base referent,Anthroponym — nickname,Semantic domain,Politics — governance and public office,6,4
+gate,UA,Base referent,Anthroponym — nickname,Semantic domain,Politics — personal and ethical conduct,3,1
+gate,UA,Base referent,Anthroponym — nickname,Semantic domain,Sports — competition and governance,1,1
+gate,UA,Base referent,Anthroponym — shortened surname,Semantic domain,Education — academia and plagiarism,1,1
+gate,UA,Base referent,Anthroponym — shortened surname,Semantic domain,Politics — governance and public office,1,1
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Corruption — public funds and procurement,35,6
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Culture — entertainment and celebrities,17,3
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Economics — finance and taxation,2,2
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Education — academia and plagiarism,9,2
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Environment — climate and ecology,2,2
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Healthcare — public health and medicine,1,1
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Media — disinformation and conspiracies,15,4
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Media — journalism and reporting,2,2
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Politics — governance and public office,150,29
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Politics — international relations,11,4
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Security — intelligence and surveillance,39,7
+gate,UA,Base referent,Anthroponym — surname,Semantic domain,Sports — competition and governance,17,6
+gate,UA,Base referent,Anthroponym — unspecified,Semantic domain,Media — journalism and reporting,1,1
+gate,UA,Base referent,Anthroponym — unspecified,Semantic domain,Politics — governance and public office,11,2
+gate,UA,Base referent,Anthroponym — unspecified,Semantic domain,Sports — competition and governance,1,1
+gate,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Business — corporate misconduct,1,1
+gate,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Economics — finance and taxation,10,1
+gate,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Education — academia and plagiarism,188,2
+gate,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Healthcare — public health and medicine,2,1
+gate,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Politics — governance and public office,10,8
+gate,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Politics — international relations,25,2
+gate,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Politics — personal and ethical conduct,1,1
+gate,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Science — research and evidence,52,1
+gate,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Security — intelligence and surveillance,3,2
+gate,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Society — social and civil issues,3,1
+gate,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Sports — competition and governance,3,3
+gate,UA,Base referent,Appellative — activity/event,Semantic domain,Media — journalism and reporting,1,1
+gate,UA,Base referent,Appellative — activity/event,Semantic domain,Politics — elections and campaigns,2,1
+gate,UA,Base referent,Appellative — activity/event,Semantic domain,Politics — governance and public office,4,3
+gate,UA,Base referent,Appellative — activity/event,Semantic domain,Politics — personal and ethical conduct,7,1
+gate,UA,Base referent,Appellative — activity/event,Semantic domain,Security — intelligence and surveillance,17,3
+gate,UA,Base referent,Appellative — activity/event,Semantic domain,Sports — competition and governance,3,2
+gate,UA,Base referent,Appellative — animal/natural entity,Semantic domain,Corruption — public funds and procurement,2,1
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Business — corporate misconduct,284,1
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Corruption — public funds and procurement,2,2
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Culture — entertainment and celebrities,2,2
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Economics — finance and taxation,1,1
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Energy — gas supply and contracts,5,1
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Environment — climate and ecology,5,1
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Healthcare — public health and medicine,1,1
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Media — disinformation and conspiracies,36,2
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Politics — elections and campaigns,1,1
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Politics — governance and public office,22,11
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Politics — international relations,4,2
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Society — social and civil issues,1,1
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Sports — competition and governance,1,1
+gate,UA,Base referent,Appellative — object/material,Semantic domain,Technology — products and platforms,13,5
+gate,UA,Base referent,Appellative — person/social role,Semantic domain,Corruption — public funds and procurement,6,1
+gate,UA,Base referent,Appellative — person/social role,Semantic domain,Media — disinformation and conspiracies,13,1
+gate,UA,Base referent,Appellative — person/social role,Semantic domain,Media — journalism and reporting,13,1
+gate,UA,Base referent,Appellative — person/social role,Semantic domain,Online culture — communities and harassment,15,1
+gate,UA,Base referent,Appellative — person/social role,Semantic domain,Politics — elections and campaigns,1,1
+gate,UA,Base referent,Appellative — person/social role,Semantic domain,Politics — governance and public office,19,8
+gate,UA,Base referent,Appellative — person/social role,Semantic domain,Security — intelligence and surveillance,1,1
+gate,UA,Base referent,Appellative — person/social role,Semantic domain,Society — social and civil issues,2,2
+gate,UA,Base referent,Appellative — person/social role,Semantic domain,Sports — competition and governance,1,1
+gate,UA,Base referent,Ergonym — company/brand,Semantic domain,Business — corporate misconduct,2,2
+gate,UA,Base referent,Ergonym — company/brand,Semantic domain,Economics — finance and taxation,2,1
+gate,UA,Base referent,Ergonym — company/brand,Semantic domain,Politics — governance and public office,1,1
+gate,UA,Base referent,Ergonym — company/brand,Semantic domain,Sports — competition and governance,1,1
+gate,UA,Base referent,Ergonym — government institution,Semantic domain,Corruption — public funds and procurement,7,3
+gate,UA,Base referent,Ergonym — government institution,Semantic domain,Education — academia and plagiarism,1,1
+gate,UA,Base referent,Ergonym — media/platform,Semantic domain,Media — disinformation and conspiracies,1,1
+gate,UA,Base referent,Ergonym — media/platform,Semantic domain,Media — journalism and reporting,2,2
+gate,UA,Base referent,Ergonym — media/platform,Semantic domain,Technology — products and platforms,2,2
+gate,UA,Base referent,Ergonym — other organisation,Semantic domain,Security — intelligence and surveillance,823,1
+gate,UA,Base referent,Ergonym — other organisation,Semantic domain,Society — social and civil issues,3,1
+gate,UA,Base referent,Ergonym — sports club/team,Semantic domain,Politics — governance and public office,1,1
+gate,UA,Base referent,Ergonym — sports club/team,Semantic domain,Sports — competition and governance,3,1
+gate,UA,Base referent,Named entity — event/document,Semantic domain,Economics — finance and taxation,2,1
+gate,UA,Base referent,Named entity — event/document,Semantic domain,Online culture — communities and harassment,1,1
+gate,UA,Base referent,Named entity — event/document,Semantic domain,Politics — governance and public office,3,1
+gate,UA,Base referent,Named entity — fictional/media title,Semantic domain,Media — journalism and reporting,1,1
+gate,UA,Base referent,Named entity — product/model,Semantic domain,Military — defence and conflict,5,2
+gate,UA,Base referent,Named entity — product/model,Semantic domain,Technology — products and platforms,1,1
+gate,UA,Base referent,Named entity — programme/project,Semantic domain,Security — intelligence and surveillance,1,1
+gate,UA,Base referent,Other base — adjective,Semantic domain,Politics — governance and public office,2,2
+gate,UA,Base referent,Other base — adjective,Semantic domain,Sports — competition and governance,3,1
+gate,UA,Base referent,Other base — bound form,Semantic domain,Politics — governance and public office,1,1
+gate,UA,Base referent,Other base — bound form,Semantic domain,Politics — international relations,2,1
+gate,UA,Base referent,Other base — multiple base,Semantic domain,Politics — governance and public office,2,2
+gate,UA,Base referent,Other base — multiple base,Semantic domain,Society — social and civil issues,1,1
+gate,UA,Base referent,Other base — multiple base,Semantic domain,Sports — competition and governance,1,1
+gate,UA,Base referent,Other base — verb,Semantic domain,Media — journalism and reporting,1,1
+gate,UA,Base referent,Other base — verb,Semantic domain,Technology — products and platforms,2,1
+gate,UA,Base referent,Toponym — city/locality,Semantic domain,Economics — finance and taxation,1,1
+gate,UA,Base referent,Toponym — city/locality,Semantic domain,Environment — climate and ecology,1,1
+gate,UA,Base referent,Toponym — city/locality,Semantic domain,Politics — elections and campaigns,1,1
+gate,UA,Base referent,Toponym — city/locality,Semantic domain,Politics — governance and public office,16,4
+gate,UA,Base referent,Toponym — city/locality,Semantic domain,Security — intelligence and surveillance,1,1
+gate,UA,Base referent,Toponym — city/locality,Semantic domain,Society — social and civil issues,1,1
+gate,UA,Base referent,Toponym — city/locality,Semantic domain,Sports — competition and governance,6,2
+gate,UA,Base referent,Toponym — country,Semantic domain,Corruption — public funds and procurement,3,1
+gate,UA,Base referent,Toponym — country,Semantic domain,Economics — finance and taxation,47,1
+gate,UA,Base referent,Toponym — country,Semantic domain,Military — defence and conflict,49,2
+gate,UA,Base referent,Toponym — country,Semantic domain,Politics — elections and campaigns,72,1
+gate,UA,Base referent,Toponym — country,Semantic domain,Politics — governance and public office,1,1
+gate,UA,Base referent,Toponym — country,Semantic domain,Politics — international relations,124,3
+gate,UA,Base referent,Toponym — landmark/site,Semantic domain,Politics — governance and public office,5,2
+gate,UA,Base referent,Toponym — landmark/site,Semantic domain,Security — intelligence and surveillance,2,2
+gate,UA,Base referent,Toponym — landmark/site,Semantic domain,Sports — competition and governance,2,1
+gate,UA,Base referent,Toponym — region/natural feature,Semantic domain,Politics — elections and campaigns,8,1
+gate,UA,Base referent,Toponym — region/natural feature,Semantic domain,Politics — governance and public office,3,2
+gate,UA,Base referent,Unclear — referent,Semantic domain,Education — academia and plagiarism,1,1
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Business — corporate misconduct,1,1
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Corruption — public funds and procurement,42,9
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Culture — entertainment and celebrities,17,3
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Economics — finance and taxation,12,5
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Education — academia and plagiarism,200,5
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Energy — gas supply and contracts,5,1
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Environment — climate and ecology,8,4
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Healthcare — public health and medicine,4,3
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Media — disinformation and conspiracies,30,7
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Media — journalism and reporting,17,5
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Military — defence and conflict,5,2
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Politics — elections and campaigns,3,2
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Politics — governance and public office,210,55
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Politics — international relations,2,2
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Security — intelligence and surveillance,857,8
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Society — social and civil issues,7,5
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Sports — competition and governance,14,10
+gate,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Technology — products and platforms,3,3
+gate,UA,Formation status,Likely adapted borrowing,Semantic domain,Corruption — public funds and procurement,3,2
+gate,UA,Formation status,Likely adapted borrowing,Semantic domain,Education — academia and plagiarism,1,1
+gate,UA,Formation status,Likely adapted borrowing,Semantic domain,Environment — climate and ecology,1,1
+gate,UA,Formation status,Likely adapted borrowing,Semantic domain,Media — journalism and reporting,1,1
+gate,UA,Formation status,Likely adapted borrowing,Semantic domain,Military — defence and conflict,1,1
+gate,UA,Formation status,Likely adapted borrowing,Semantic domain,Politics — governance and public office,11,9
+gate,UA,Formation status,Likely adapted borrowing,Semantic domain,Politics — international relations,47,6
+gate,UA,Formation status,Likely adapted borrowing,Semantic domain,Security — intelligence and surveillance,5,4
+gate,UA,Formation status,Likely adapted borrowing,Semantic domain,Society — social and civil issues,1,1
+gate,UA,Formation status,Likely adapted borrowing,Semantic domain,Sports — competition and governance,6,3
+gate,UA,Formation status,Likely adapted borrowing,Semantic domain,Technology — products and platforms,1,1
+gate,UA,Formation status,Translation / calque,Semantic domain,Politics — governance and public office,1,1
+gate,UA,Formation status,Translation / calque,Semantic domain,Politics — international relations,75,1
+gate,UA,Formation status,Translation / calque,Semantic domain,Science — research and evidence,52,1
+gate,UA,Formation status,Translation / calque,Semantic domain,Technology — products and platforms,1,1
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Business — corporate misconduct,286,3
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Corruption — public funds and procurement,10,3
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Culture — entertainment and celebrities,2,2
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Economics — finance and taxation,47,1
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Education — academia and plagiarism,1,1
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Media — disinformation and conspiracies,35,1
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Media — journalism and reporting,3,3
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Military — defence and conflict,39,1
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Online culture — communities and harassment,16,2
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Politics — elections and campaigns,82,4
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Politics — governance and public office,31,17
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Politics — international relations,39,3
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Politics — personal and ethical conduct,23,5
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Security — intelligence and surveillance,9,4
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Society — social and civil issues,3,1
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Sports — competition and governance,23,9
+gate,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Technology — products and platforms,13,4
+gate,UA,Formation status,Ukrainian innovation,Semantic domain,Economics — finance and taxation,4,2
+gate,UA,Formation status,Ukrainian innovation,Semantic domain,Education — academia and plagiarism,1,1
+gate,UA,Formation status,Ukrainian innovation,Semantic domain,Politics — governance and public office,15,5
+gate,UA,Formation status,Ukrainian innovation,Semantic domain,Politics — international relations,2,1
+gate,UA,Formation status,Uncertain,Semantic domain,Economics — finance and taxation,2,1
+gate,UA,Formation status,Uncertain,Semantic domain,Military — defence and conflict,9,1
+gate,UA,Formation status,Uncertain,Semantic domain,Politics — governance and public office,5,2
+gate,UA,Formation status,Uncertain,Semantic domain,Politics — international relations,1,1
+gate,UA,Formation status,Uncertain,Semantic domain,Security — intelligence and surveillance,16,2
+gate,UA,Formation status,Likely Ukrainian innovation,Grammatical base,Noun — common,283,41
+gate,UA,Formation status,Likely Ukrainian innovation,Grammatical base,Noun — proper,1148,80
+gate,UA,Formation status,Likely Ukrainian innovation,Grammatical base,Other — multiple base,4,4
+gate,UA,Formation status,Likely Ukrainian innovation,Grammatical base,Unclear,1,1
+gate,UA,Formation status,Likely Ukrainian innovation,Grammatical base,Verb,1,1
+gate,UA,Formation status,Likely adapted borrowing,Grammatical base,Adjective,4,1
+gate,UA,Formation status,Likely adapted borrowing,Grammatical base,Noun — common,9,8
+gate,UA,Formation status,Likely adapted borrowing,Grammatical base,Noun — proper,64,19
+gate,UA,Formation status,Likely adapted borrowing,Grammatical base,Other — bound form,1,1
+gate,UA,Formation status,Translation / calque,Grammatical base,Noun — common,54,3
+gate,UA,Formation status,Translation / calque,Grammatical base,Noun — proper,75,1
+gate,UA,Formation status,Transliteration / adapted borrowing,Grammatical base,Noun — common,409,27
+gate,UA,Formation status,Transliteration / adapted borrowing,Grammatical base,Noun — proper,251,31
+gate,UA,Formation status,Transliteration / adapted borrowing,Grammatical base,Verb,2,1
+gate,UA,Formation status,Ukrainian innovation,Grammatical base,Noun — common,12,3
+gate,UA,Formation status,Ukrainian innovation,Grammatical base,Noun — proper,8,5
+gate,UA,Formation status,Ukrainian innovation,Grammatical base,Other — bound form,2,1
+gate,UA,Formation status,Uncertain,Grammatical base,Noun — common,17,3
+gate,UA,Formation status,Uncertain,Grammatical base,Noun — proper,16,4
+holic,EN,Grammatical base,Adjective,Semantic domain,Health / Psychology,1,1
+holic,EN,Grammatical base,Adjective,Semantic domain,Media / Culture,1,1
+holic,EN,Grammatical base,Noun — common,Semantic domain,Economics / Finance,3,2
+holic,EN,Grammatical base,Noun — common,Semantic domain,Education / Knowledge,5,4
+holic,EN,Grammatical base,Noun — common,Semantic domain,Fashion / Beauty,43,23
+holic,EN,Grammatical base,Noun — common,Semantic domain,Food / Drink,109,54
+holic,EN,Grammatical base,Noun — common,Semantic domain,Health / Psychology,43,14
+holic,EN,Grammatical base,Noun — common,Semantic domain,Hobbies / Crafts,95,66
+holic,EN,Grammatical base,Noun — common,Semantic domain,Media / Culture,109,43
+holic,EN,Grammatical base,Noun — common,Semantic domain,Other,8,5
+holic,EN,Grammatical base,Noun — common,Semantic domain,Politics / Public affairs,4,3
+holic,EN,Grammatical base,Noun — common,Semantic domain,Relationships / Sexuality,25,7
+holic,EN,Grammatical base,Noun — common,Semantic domain,Shopping / Consumerism,6,6
+holic,EN,Grammatical base,Noun — common,Semantic domain,Sports / Fitness,22,12
+holic,EN,Grammatical base,Noun — common,Semantic domain,Technology / Internet,27,22
+holic,EN,Grammatical base,Noun — common,Semantic domain,Travel / Tourism,5,2
+holic,EN,Grammatical base,Noun — common,Semantic domain,Work / Career,1971,8
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Economics / Finance,1,1
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Education / Knowledge,2,2
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Fashion / Beauty,2,2
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Food / Drink,1,1
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Health / Psychology,1,1
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Hobbies / Crafts,14,13
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Media / Culture,35,33
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Politics / Public affairs,1,1
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Shopping / Consumerism,1,1
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Sports / Fitness,3,3
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Technology / Internet,23,14
+holic,EN,Grammatical base,Noun — proper,Semantic domain,Travel / Tourism,9,5
+holic,EN,Grammatical base,Other — bound form,Semantic domain,Environment / Sustainability,1,1
+holic,EN,Grammatical base,Other — bound form,Semantic domain,Food / Drink,244,2
+holic,EN,Grammatical base,Other — bound form,Semantic domain,Health / Psychology,2,2
+holic,EN,Grammatical base,Other — bound form,Semantic domain,Hobbies / Crafts,6,5
+holic,EN,Grammatical base,Other — bound form,Semantic domain,Media / Culture,6,2
+holic,EN,Grammatical base,Other — bound form,Semantic domain,Other,4,4
+holic,EN,Grammatical base,Other — bound form,Semantic domain,Relationships / Sexuality,1,1
+holic,EN,Grammatical base,Other — bound form,Semantic domain,Shopping / Consumerism,1,1
+holic,EN,Grammatical base,Other — bound form,Semantic domain,Sports / Fitness,2,2
+holic,EN,Grammatical base,Other — bound form,Semantic domain,Technology / Internet,1,1
+holic,EN,Grammatical base,Other — bound form,Semantic domain,Travel / Tourism,1,1
+holic,EN,Grammatical base,Other — multiple base,Semantic domain,Food / Drink,2,2
+holic,EN,Grammatical base,Other — multiple base,Semantic domain,Media / Culture,1,1
+holic,EN,Grammatical base,Verb,Semantic domain,Economics / Finance,2,2
+holic,EN,Grammatical base,Verb,Semantic domain,Education / Knowledge,2,1
+holic,EN,Grammatical base,Verb,Semantic domain,Fashion / Beauty,1,1
+holic,EN,Grammatical base,Verb,Semantic domain,Food / Drink,2,1
+holic,EN,Grammatical base,Verb,Semantic domain,Health / Psychology,5,5
+holic,EN,Grammatical base,Verb,Semantic domain,Hobbies / Crafts,6,5
+holic,EN,Grammatical base,Verb,Semantic domain,Media / Culture,5,3
+holic,EN,Grammatical base,Verb,Semantic domain,Other,5,3
+holic,EN,Grammatical base,Verb,Semantic domain,Relationships / Sexuality,3,2
+holic,EN,Grammatical base,Verb,Semantic domain,Shopping / Consumerism,251,4
+holic,EN,Grammatical base,Verb,Semantic domain,Sports / Fitness,3,3
+holic,EN,Grammatical base,Verb,Semantic domain,Technology / Internet,10,8
+holic,EN,Grammatical base,Verb,Semantic domain,Work / Career,1,1
+holic,EN,Base referent,Anthroponym — full name,Semantic domain,Media / Culture,2,2
+holic,EN,Base referent,Anthroponym — given name,Semantic domain,Media / Culture,2,2
+holic,EN,Base referent,Anthroponym — nickname,Semantic domain,Media / Culture,3,3
+holic,EN,Base referent,Anthroponym — nickname,Semantic domain,Sports / Fitness,1,1
+holic,EN,Base referent,Anthroponym — shortened surname,Semantic domain,Media / Culture,1,1
+holic,EN,Base referent,Anthroponym — surname,Semantic domain,Media / Culture,5,5
+holic,EN,Base referent,Anthroponym — surname,Semantic domain,Politics / Public affairs,1,1
+holic,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Economics / Finance,3,2
+holic,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Education / Knowledge,4,3
+holic,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Fashion / Beauty,3,3
+holic,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Health / Psychology,37,8
+holic,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Hobbies / Crafts,2,2
+holic,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Media / Culture,41,25
+holic,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Other,4,3
+holic,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Politics / Public affairs,4,3
+holic,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Shopping / Consumerism,1,1
+holic,EN,Base referent,Appellative — abstract concept/field,Semantic domain,Technology / Internet,18,15
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Education / Knowledge,1,1
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Fashion / Beauty,1,1
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Health / Psychology,5,5
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Hobbies / Crafts,20,16
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Media / Culture,9,5
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Other,3,1
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Relationships / Sexuality,23,5
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Shopping / Consumerism,2,2
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Sports / Fitness,17,10
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Technology / Internet,3,3
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Travel / Tourism,4,1
+holic,EN,Base referent,Appellative — activity/event,Semantic domain,Work / Career,1969,6
+holic,EN,Base referent,Appellative — animal/natural entity,Semantic domain,Hobbies / Crafts,15,10
+holic,EN,Base referent,Appellative — animal/natural entity,Semantic domain,Media / Culture,1,1
+holic,EN,Base referent,Appellative — object/material,Semantic domain,Fashion / Beauty,38,18
+holic,EN,Base referent,Appellative — object/material,Semantic domain,Food / Drink,109,54
+holic,EN,Base referent,Appellative — object/material,Semantic domain,Hobbies / Crafts,53,35
+holic,EN,Base referent,Appellative — object/material,Semantic domain,Media / Culture,29,6
+holic,EN,Base referent,Appellative — object/material,Semantic domain,Shopping / Consumerism,3,3
+holic,EN,Base referent,Appellative — object/material,Semantic domain,Sports / Fitness,4,1
+holic,EN,Base referent,Appellative — object/material,Semantic domain,Technology / Internet,6,4
+holic,EN,Base referent,Appellative — person/social role,Semantic domain,Health / Psychology,1,1
+holic,EN,Base referent,Appellative — person/social role,Semantic domain,Hobbies / Crafts,2,1
+holic,EN,Base referent,Appellative — person/social role,Semantic domain,Media / Culture,29,6
+holic,EN,Base referent,Appellative — person/social role,Semantic domain,Other,1,1
+holic,EN,Base referent,Appellative — person/social role,Semantic domain,Relationships / Sexuality,2,2
+holic,EN,Base referent,Appellative — person/social role,Semantic domain,Work / Career,1,1
+holic,EN,Base referent,Appellative — place/environment,Semantic domain,Fashion / Beauty,1,1
+holic,EN,Base referent,Appellative — place/environment,Semantic domain,Hobbies / Crafts,3,3
+holic,EN,Base referent,Appellative — place/environment,Semantic domain,Sports / Fitness,1,1
+holic,EN,Base referent,Appellative — place/environment,Semantic domain,Travel / Tourism,1,1
+holic,EN,Base referent,Ergonym — company/brand,Semantic domain,Economics / Finance,1,1
+holic,EN,Base referent,Ergonym — company/brand,Semantic domain,Fashion / Beauty,2,2
+holic,EN,Base referent,Ergonym — company/brand,Semantic domain,Food / Drink,1,1
+holic,EN,Base referent,Ergonym — company/brand,Semantic domain,Hobbies / Crafts,9,9
+holic,EN,Base referent,Ergonym — company/brand,Semantic domain,Media / Culture,1,1
+holic,EN,Base referent,Ergonym — company/brand,Semantic domain,Technology / Internet,3,2
+holic,EN,Base referent,Ergonym — media/platform,Semantic domain,Media / Culture,2,2
+holic,EN,Base referent,Ergonym — media/platform,Semantic domain,Shopping / Consumerism,1,1
+holic,EN,Base referent,Ergonym — media/platform,Semantic domain,Sports / Fitness,1,1
+holic,EN,Base referent,Ergonym — media/platform,Semantic domain,Technology / Internet,12,6
+holic,EN,Base referent,Named entity — event/document,Semantic domain,Media / Culture,1,1
+holic,EN,Base referent,Named entity — fictional/media title,Semantic domain,Education / Knowledge,1,1
+holic,EN,Base referent,Named entity — fictional/media title,Semantic domain,Media / Culture,16,14
+holic,EN,Base referent,Named entity — other named entity,Semantic domain,Technology / Internet,2,2
+holic,EN,Base referent,Named entity — product/model,Semantic domain,Health / Psychology,1,1
+holic,EN,Base referent,Named entity — product/model,Semantic domain,Hobbies / Crafts,5,4
+holic,EN,Base referent,Named entity — product/model,Semantic domain,Media / Culture,2,2
+holic,EN,Base referent,Named entity — product/model,Semantic domain,Technology / Internet,2,2
+holic,EN,Base referent,Other base — adjective,Semantic domain,Health / Psychology,1,1
+holic,EN,Base referent,Other base — adjective,Semantic domain,Media / Culture,1,1
+holic,EN,Base referent,Other base — bound form,Semantic domain,Environment / Sustainability,1,1
+holic,EN,Base referent,Other base — bound form,Semantic domain,Food / Drink,244,2
+holic,EN,Base referent,Other base — bound form,Semantic domain,Health / Psychology,2,2
+holic,EN,Base referent,Other base — bound form,Semantic domain,Hobbies / Crafts,6,5
+holic,EN,Base referent,Other base — bound form,Semantic domain,Media / Culture,6,2
+holic,EN,Base referent,Other base — bound form,Semantic domain,Other,4,4
+holic,EN,Base referent,Other base — bound form,Semantic domain,Relationships / Sexuality,1,1
+holic,EN,Base referent,Other base — bound form,Semantic domain,Shopping / Consumerism,1,1
+holic,EN,Base referent,Other base — bound form,Semantic domain,Sports / Fitness,2,2
+holic,EN,Base referent,Other base — bound form,Semantic domain,Technology / Internet,1,1
+holic,EN,Base referent,Other base — bound form,Semantic domain,Travel / Tourism,1,1
+holic,EN,Base referent,Other base — multiple base,Semantic domain,Food / Drink,2,2
+holic,EN,Base referent,Other base — multiple base,Semantic domain,Media / Culture,1,1
+holic,EN,Base referent,Other base — verb,Semantic domain,Economics / Finance,2,2
+holic,EN,Base referent,Other base — verb,Semantic domain,Education / Knowledge,2,1
+holic,EN,Base referent,Other base — verb,Semantic domain,Fashion / Beauty,1,1
+holic,EN,Base referent,Other base — verb,Semantic domain,Food / Drink,2,1
+holic,EN,Base referent,Other base — verb,Semantic domain,Health / Psychology,5,5
+holic,EN,Base referent,Other base — verb,Semantic domain,Hobbies / Crafts,6,5
+holic,EN,Base referent,Other base — verb,Semantic domain,Media / Culture,5,3
+holic,EN,Base referent,Other base — verb,Semantic domain,Other,5,3
+holic,EN,Base referent,Other base — verb,Semantic domain,Relationships / Sexuality,3,2
+holic,EN,Base referent,Other base — verb,Semantic domain,Shopping / Consumerism,251,4
+holic,EN,Base referent,Other base — verb,Semantic domain,Sports / Fitness,3,3
+holic,EN,Base referent,Other base — verb,Semantic domain,Technology / Internet,10,8
+holic,EN,Base referent,Other base — verb,Semantic domain,Work / Career,1,1
+holic,EN,Base referent,Toponym — city/locality,Semantic domain,Travel / Tourism,1,1
+holic,EN,Base referent,Toponym — country,Semantic domain,Travel / Tourism,2,1
+holic,EN,Base referent,Toponym — landmark/site,Semantic domain,Sports / Fitness,1,1
+holic,EN,Base referent,Toponym — region/natural feature,Semantic domain,Travel / Tourism,6,3
+holic,EN,Base referent,Unclear — referent,Semantic domain,Education / Knowledge,1,1
+holic,EN,Base referent,Unclear — referent,Semantic domain,Technology / Internet,4,2
+holic,EN,Base referent,Unclear — referent,Semantic domain,Work / Career,1,1
+holic,EN,Semantic base,Abstract concept / value / state,Semantic domain,Economics / Finance,3,2
+holic,EN,Semantic base,Abstract concept / value / state,Semantic domain,Environment / Sustainability,1,1
+holic,EN,Semantic base,Abstract concept / value / state,Semantic domain,Fashion / Beauty,3,3
+holic,EN,Semantic base,Abstract concept / value / state,Semantic domain,Health / Psychology,40,11
+holic,EN,Semantic base,Abstract concept / value / state,Semantic domain,Hobbies / Crafts,2,2
+holic,EN,Semantic base,Abstract concept / value / state,Semantic domain,Media / Culture,2,2
+holic,EN,Semantic base,Abstract concept / value / state,Semantic domain,Other,6,5
+holic,EN,Semantic base,Abstract concept / value / state,Semantic domain,Politics / Public affairs,4,3
+holic,EN,Semantic base,Abstract concept / value / state,Semantic domain,Shopping / Consumerism,1,1
+holic,EN,Semantic base,Abstract concept / value / state,Semantic domain,Technology / Internet,1,1
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Economics / Finance,2,2
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Education / Knowledge,3,2
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Fashion / Beauty,2,2
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Food / Drink,3,2
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Health / Psychology,10,10
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Hobbies / Crafts,28,22
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Media / Culture,14,8
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Other,10,6
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Relationships / Sexuality,26,7
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Shopping / Consumerism,254,7
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Sports / Fitness,22,15
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Technology / Internet,13,11
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Travel / Tourism,4,1
+holic,EN,Semantic base,Activity / behaviour,Semantic domain,Work / Career,1970,7
+holic,EN,Semantic base,Animal / plant / other creature,Semantic domain,Hobbies / Crafts,17,12
+holic,EN,Semantic base,Animal / plant / other creature,Semantic domain,Media / Culture,1,1
+holic,EN,Semantic base,Media / content / information,Semantic domain,Education / Knowledge,4,3
+holic,EN,Semantic base,Media / content / information,Semantic domain,Hobbies / Crafts,1,1
+holic,EN,Semantic base,Media / content / information,Semantic domain,Media / Culture,76,33
+holic,EN,Semantic base,Media / content / information,Semantic domain,Technology / Internet,7,4
+holic,EN,Semantic base,Object / product,Semantic domain,Fashion / Beauty,37,17
+holic,EN,Semantic base,Object / product,Semantic domain,Hobbies / Crafts,51,34
+holic,EN,Semantic base,Object / product,Semantic domain,Media / Culture,2,2
+holic,EN,Semantic base,Object / product,Semantic domain,Shopping / Consumerism,3,3
+holic,EN,Semantic base,Object / product,Semantic domain,Sports / Fitness,4,1
+holic,EN,Semantic base,Object / product,Semantic domain,Technology / Internet,5,3
+holic,EN,Semantic base,Person / social role,Semantic domain,Health / Psychology,1,1
+holic,EN,Semantic base,Person / social role,Semantic domain,Hobbies / Crafts,2,1
+holic,EN,Semantic base,Person / social role,Semantic domain,Media / Culture,49,25
+holic,EN,Semantic base,Person / social role,Semantic domain,Other,1,1
+holic,EN,Semantic base,Person / social role,Semantic domain,Politics / Public affairs,1,1
+holic,EN,Semantic base,Person / social role,Semantic domain,Relationships / Sexuality,3,3
+holic,EN,Semantic base,Person / social role,Semantic domain,Sports / Fitness,1,1
+holic,EN,Semantic base,Person / social role,Semantic domain,Work / Career,1,1
+holic,EN,Semantic base,Place / environment,Semantic domain,Education / Knowledge,1,1
+holic,EN,Semantic base,Place / environment,Semantic domain,Fashion / Beauty,1,1
+holic,EN,Semantic base,Place / environment,Semantic domain,Hobbies / Crafts,3,3
+holic,EN,Semantic base,Place / environment,Semantic domain,Sports / Fitness,2,2
+holic,EN,Semantic base,Place / environment,Semantic domain,Travel / Tourism,10,6
+holic,EN,Semantic base,Proper-name entity / brand,Semantic domain,Economics / Finance,1,1
+holic,EN,Semantic base,Proper-name entity / brand,Semantic domain,Education / Knowledge,1,1
+holic,EN,Semantic base,Proper-name entity / brand,Semantic domain,Fashion / Beauty,2,2
+holic,EN,Semantic base,Proper-name entity / brand,Semantic domain,Food / Drink,1,1
+holic,EN,Semantic base,Proper-name entity / brand,Semantic domain,Health / Psychology,1,1
+holic,EN,Semantic base,Proper-name entity / brand,Semantic domain,Hobbies / Crafts,6,6
+holic,EN,Semantic base,Proper-name entity / brand,Semantic domain,Media / Culture,12,11
+holic,EN,Semantic base,Proper-name entity / brand,Semantic domain,Technology / Internet,3,2
+holic,EN,Semantic base,Substance / material,Semantic domain,Fashion / Beauty,1,1
+holic,EN,Semantic base,Substance / material,Semantic domain,Food / Drink,354,56
+holic,EN,Semantic base,Substance / material,Semantic domain,Hobbies / Crafts,11,9
+holic,EN,Semantic base,Substance / material,Semantic domain,Travel / Tourism,1,1
+holic,EN,Semantic base,Technology / platform,Semantic domain,Media / Culture,1,1
+holic,EN,Semantic base,Technology / platform,Semantic domain,Shopping / Consumerism,1,1
+holic,EN,Semantic base,Technology / platform,Semantic domain,Sports / Fitness,1,1
+holic,EN,Semantic base,Technology / platform,Semantic domain,Technology / Internet,32,24
+holic,EN,Semantic base,Unclear / other,Semantic domain,Work / Career,1,1
+holic,UA,Grammatical base,Adjective,Semantic domain,Food / Drink,1,1
+holic,UA,Grammatical base,Adjective,Semantic domain,Health / Psychology,7,2
+holic,UA,Grammatical base,Noun — common,Semantic domain,Economics / Finance,2,1
+holic,UA,Grammatical base,Noun — common,Semantic domain,Education / Knowledge,1,1
+holic,UA,Grammatical base,Noun — common,Semantic domain,Fashion / Beauty,42,4
+holic,UA,Grammatical base,Noun — common,Semantic domain,Food / Drink,21,7
+holic,UA,Grammatical base,Noun — common,Semantic domain,Health / Psychology,15,4
+holic,UA,Grammatical base,Noun — common,Semantic domain,Hobbies / Crafts,17,5
+holic,UA,Grammatical base,Noun — common,Semantic domain,Media / Culture,23,8
+holic,UA,Grammatical base,Noun — common,Semantic domain,Other,1,1
+holic,UA,Grammatical base,Noun — common,Semantic domain,Politics / Public affairs,10,4
+holic,UA,Grammatical base,Noun — common,Semantic domain,Relationships / Sexuality,96,2
+holic,UA,Grammatical base,Noun — common,Semantic domain,Shopping / Consumerism,938,2
+holic,UA,Grammatical base,Noun — common,Semantic domain,Sports / Fitness,6,4
+holic,UA,Grammatical base,Noun — common,Semantic domain,Technology / Internet,31,10
+holic,UA,Grammatical base,Noun — common,Semantic domain,Travel / Tourism,6,4
+holic,UA,Grammatical base,Noun — common,Semantic domain,Work / Career,2945,6
+holic,UA,Grammatical base,Noun — proper,Semantic domain,Education / Knowledge,2,1
+holic,UA,Grammatical base,Noun — proper,Semantic domain,Technology / Internet,3,3
+holic,UA,Grammatical base,Other — bound form,Semantic domain,Economics / Finance,1,1
+holic,UA,Grammatical base,Other — bound form,Semantic domain,Education / Knowledge,1,1
+holic,UA,Grammatical base,Other — bound form,Semantic domain,Environment / Sustainability,2,1
+holic,UA,Grammatical base,Other — bound form,Semantic domain,Food / Drink,49,1
+holic,UA,Grammatical base,Other — bound form,Semantic domain,Hobbies / Crafts,1,1
+holic,UA,Grammatical base,Other — bound form,Semantic domain,Media / Culture,4,2
+holic,UA,Grammatical base,Other — bound form,Semantic domain,Relationships / Sexuality,1,1
+holic,UA,Grammatical base,Other — bound form,Semantic domain,Sports / Fitness,1,1
+holic,UA,Grammatical base,Other — bound form,Semantic domain,Technology / Internet,4,3
+holic,UA,Grammatical base,Other — multiple base,Semantic domain,Politics / Public affairs,1,1
+holic,UA,Grammatical base,Unclear,Semantic domain,Politics / Public affairs,1,1
+holic,UA,Grammatical base,Verb,Semantic domain,Health / Psychology,1,1
+holic,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Economics / Finance,2,1
+holic,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Education / Knowledge,1,1
+holic,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Fashion / Beauty,38,1
+holic,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Health / Psychology,13,2
+holic,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Media / Culture,8,5
+holic,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Politics / Public affairs,9,3
+holic,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Technology / Internet,24,7
+holic,UA,Base referent,Appellative — abstract concept/field,Semantic domain,Work / Career,3,1
+holic,UA,Base referent,Appellative — activity/event,Semantic domain,Health / Psychology,1,1
+holic,UA,Base referent,Appellative — activity/event,Semantic domain,Hobbies / Crafts,14,2
+holic,UA,Base referent,Appellative — activity/event,Semantic domain,Media / Culture,2,1
+holic,UA,Base referent,Appellative — activity/event,Semantic domain,Politics / Public affairs,1,1
+holic,UA,Base referent,Appellative — activity/event,Semantic domain,Relationships / Sexuality,95,1
+holic,UA,Base referent,Appellative — activity/event,Semantic domain,Shopping / Consumerism,938,2
+holic,UA,Base referent,Appellative — activity/event,Semantic domain,Sports / Fitness,5,3
+holic,UA,Base referent,Appellative — activity/event,Semantic domain,Technology / Internet,5,2
+holic,UA,Base referent,Appellative — activity/event,Semantic domain,Travel / Tourism,5,3
+holic,UA,Base referent,Appellative — activity/event,Semantic domain,Work / Career,2942,5
+holic,UA,Base referent,Appellative — object/material,Semantic domain,Fashion / Beauty,4,3
+holic,UA,Base referent,Appellative — object/material,Semantic domain,Food / Drink,21,7
+holic,UA,Base referent,Appellative — object/material,Semantic domain,Hobbies / Crafts,3,3
+holic,UA,Base referent,Appellative — object/material,Semantic domain,Media / Culture,13,2
+holic,UA,Base referent,Appellative — object/material,Semantic domain,Other,1,1
+holic,UA,Base referent,Appellative — object/material,Semantic domain,Sports / Fitness,1,1
+holic,UA,Base referent,Appellative — object/material,Semantic domain,Technology / Internet,2,1
+holic,UA,Base referent,Appellative — person/social role,Semantic domain,Relationships / Sexuality,1,1
+holic,UA,Base referent,Appellative — place/environment,Semantic domain,Travel / Tourism,1,1
+holic,UA,Base referent,Ergonym — media/platform,Semantic domain,Technology / Internet,2,2
+holic,UA,Base referent,Named entity — product/model,Semantic domain,Technology / Internet,1,1
+holic,UA,Base referent,Named entity — programme/project,Semantic domain,Education / Knowledge,2,1
+holic,UA,Base referent,Other base — adjective,Semantic domain,Food / Drink,1,1
+holic,UA,Base referent,Other base — adjective,Semantic domain,Health / Psychology,7,2
+holic,UA,Base referent,Other base — bound form,Semantic domain,Economics / Finance,1,1
+holic,UA,Base referent,Other base — bound form,Semantic domain,Education / Knowledge,1,1
+holic,UA,Base referent,Other base — bound form,Semantic domain,Environment / Sustainability,2,1
+holic,UA,Base referent,Other base — bound form,Semantic domain,Food / Drink,49,1
+holic,UA,Base referent,Other base — bound form,Semantic domain,Hobbies / Crafts,1,1
+holic,UA,Base referent,Other base — bound form,Semantic domain,Media / Culture,4,2
+holic,UA,Base referent,Other base — bound form,Semantic domain,Relationships / Sexuality,1,1
+holic,UA,Base referent,Other base — bound form,Semantic domain,Sports / Fitness,1,1
+holic,UA,Base referent,Other base — bound form,Semantic domain,Technology / Internet,4,3
+holic,UA,Base referent,Other base — multiple base,Semantic domain,Politics / Public affairs,1,1
+holic,UA,Base referent,Other base — verb,Semantic domain,Health / Psychology,1,1
+holic,UA,Base referent,Unclear — referent,Semantic domain,Health / Psychology,1,1
+holic,UA,Base referent,Unclear — referent,Semantic domain,Politics / Public affairs,1,1
+holic,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Education / Knowledge,1,1
+holic,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Fashion / Beauty,1,1
+holic,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Hobbies / Crafts,2,2
+holic,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Media / Culture,4,3
+holic,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Politics / Public affairs,10,4
+holic,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Sports / Fitness,1,1
+holic,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Travel / Tourism,1,1
+holic,UA,Formation status,Likely Ukrainian innovation,Semantic domain,Work / Career,4,2
+holic,UA,Formation status,Likely adapted borrowing,Semantic domain,Food / Drink,1,1
+holic,UA,Formation status,Likely adapted borrowing,Semantic domain,Health / Psychology,1,1
+holic,UA,Formation status,Likely adapted borrowing,Semantic domain,Media / Culture,1,1
+holic,UA,Formation status,Likely adapted borrowing,Semantic domain,Other,1,1
+holic,UA,Formation status,Likely adapted borrowing,Semantic domain,Relationships / Sexuality,1,1
+holic,UA,Formation status,Likely adapted borrowing,Semantic domain,Shopping / Consumerism,7,1
+holic,UA,Formation status,Likely adapted borrowing,Semantic domain,Technology / Internet,7,2
+holic,UA,Formation status,Translation / calque,Semantic domain,Economics / Finance,2,1
+holic,UA,Formation status,Translation / calque,Semantic domain,Health / Psychology,19,3
+holic,UA,Formation status,Translation / calque,Semantic domain,Media / Culture,1,1
+holic,UA,Formation status,Translation / calque,Semantic domain,Sports / Fitness,1,1
+holic,UA,Formation status,Translation / calque,Semantic domain,Technology / Internet,2,2
+holic,UA,Formation status,Translation / calque,Semantic domain,Work / Career,2938,3
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Education / Knowledge,1,1
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Environment / Sustainability,2,1
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Fashion / Beauty,40,2
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Food / Drink,51,3
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Hobbies / Crafts,3,1
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Media / Culture,9,3
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Relationships / Sexuality,95,1
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Shopping / Consumerism,931,1
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Sports / Fitness,2,2
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Technology / Internet,5,5
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Travel / Tourism,2,1
+holic,UA,Formation status,Transliteration / adapted borrowing,Semantic domain,Work / Career,3,1
+holic,UA,Formation status,Ukrainian innovation,Semantic domain,Economics / Finance,1,1
+holic,UA,Formation status,Ukrainian innovation,Semantic domain,Food / Drink,3,1
+holic,UA,Formation status,Ukrainian innovation,Semantic domain,Health / Psychology,2,2
+holic,UA,Formation status,Ukrainian innovation,Semantic domain,Hobbies / Crafts,11,1
+holic,UA,Formation status,Ukrainian innovation,Semantic domain,Media / Culture,3,1
+holic,UA,Formation status,Ukrainian innovation,Semantic domain,Politics / Public affairs,1,1
+holic,UA,Formation status,Ukrainian innovation,Semantic domain,Relationships / Sexuality,1,1
+holic,UA,Formation status,Ukrainian innovation,Semantic domain,Sports / Fitness,3,1
+holic,UA,Formation status,Ukrainian innovation,Semantic domain,Technology / Internet,16,3
+holic,UA,Formation status,Ukrainian innovation,Semantic domain,Travel / Tourism,2,1
+holic,UA,Formation status,Uncertain,Semantic domain,Education / Knowledge,2,1
+holic,UA,Formation status,Uncertain,Semantic domain,Fashion / Beauty,1,1
+holic,UA,Formation status,Uncertain,Semantic domain,Food / Drink,16,4
+holic,UA,Formation status,Uncertain,Semantic domain,Health / Psychology,1,1
+holic,UA,Formation status,Uncertain,Semantic domain,Hobbies / Crafts,2,2
+holic,UA,Formation status,Uncertain,Semantic domain,Media / Culture,9,2
+holic,UA,Formation status,Uncertain,Semantic domain,Politics / Public affairs,1,1
+holic,UA,Formation status,Uncertain,Semantic domain,Technology / Internet,8,5
+holic,UA,Formation status,Uncertain,Semantic domain,Travel / Tourism,1,1
+holic,UA,Formation status,Likely Ukrainian innovation,Grammatical base,Noun — common,23,14
+holic,UA,Formation status,Likely Ukrainian innovation,Grammatical base,Other — bound form,1,1
+holic,UA,Formation status,Likely adapted borrowing,Grammatical base,Noun — common,15,5
+holic,UA,Formation status,Likely adapted borrowing,Grammatical base,Other — bound form,4,3
+holic,UA,Formation status,Translation / calque,Grammatical base,Adjective,6,1
+holic,UA,Formation status,Translation / calque,Grammatical base,Noun — common,2957,10
+holic,UA,Formation status,Transliteration / adapted borrowing,Grammatical base,Noun — common,1088,15
+holic,UA,Formation status,Transliteration / adapted borrowing,Grammatical base,Noun — proper,2,2
+holic,UA,Formation status,Transliteration / adapted borrowing,Grammatical base,Other — bound form,54,5
+holic,UA,Formation status,Ukrainian innovation,Grammatical base,Adjective,1,1
+holic,UA,Formation status,Ukrainian innovation,Grammatical base,Noun — common,37,9
+holic,UA,Formation status,Ukrainian innovation,Grammatical base,Other — bound form,4,2
+holic,UA,Formation status,Ukrainian innovation,Grammatical base,Other — multiple base,1,1
+holic,UA,Formation status,Uncertain,Grammatical base,Adjective,1,1
+holic,UA,Formation status,Uncertain,Grammatical base,Noun — common,34,12
+holic,UA,Formation status,Uncertain,Grammatical base,Noun — proper,3,2
+holic,UA,Formation status,Uncertain,Grammatical base,Other — bound form,1,1
+holic,UA,Formation status,Uncertain,Grammatical base,Unclear,1,1
+holic,UA,Formation status,Uncertain,Grammatical base,Verb,1,1
+holic,UA,Semantic base,Abstract concept / value / state,Semantic domain,Economics / Finance,3,2
+holic,UA,Semantic base,Abstract concept / value / state,Semantic domain,Environment / Sustainability,2,1
+holic,UA,Semantic base,Abstract concept / value / state,Semantic domain,Fashion / Beauty,38,1
+holic,UA,Semantic base,Abstract concept / value / state,Semantic domain,Health / Psychology,20,4
+holic,UA,Semantic base,Abstract concept / value / state,Semantic domain,Politics / Public affairs,9,3
+holic,UA,Semantic base,Abstract concept / value / state,Semantic domain,Work / Career,3,1
+holic,UA,Semantic base,Activity / behaviour,Semantic domain,Health / Psychology,2,2
+holic,UA,Semantic base,Activity / behaviour,Semantic domain,Hobbies / Crafts,15,3
+holic,UA,Semantic base,Activity / behaviour,Semantic domain,Media / Culture,2,1
+holic,UA,Semantic base,Activity / behaviour,Semantic domain,Politics / Public affairs,1,1
+holic,UA,Semantic base,Activity / behaviour,Semantic domain,Relationships / Sexuality,95,1
+holic,UA,Semantic base,Activity / behaviour,Semantic domain,Shopping / Consumerism,938,2
+holic,UA,Semantic base,Activity / behaviour,Semantic domain,Sports / Fitness,5,3
+holic,UA,Semantic base,Activity / behaviour,Semantic domain,Technology / Internet,5,2
+holic,UA,Semantic base,Activity / behaviour,Semantic domain,Travel / Tourism,5,3
+holic,UA,Semantic base,Activity / behaviour,Semantic domain,Work / Career,2942,5
+holic,UA,Semantic base,Media / content / information,Semantic domain,Education / Knowledge,1,1
+holic,UA,Semantic base,Media / content / information,Semantic domain,Media / Culture,25,9
+holic,UA,Semantic base,Media / content / information,Semantic domain,Politics / Public affairs,1,1
+holic,UA,Semantic base,Media / content / information,Semantic domain,Technology / Internet,2,1
+holic,UA,Semantic base,Object / product,Semantic domain,Fashion / Beauty,4,3
+holic,UA,Semantic base,Object / product,Semantic domain,Hobbies / Crafts,2,2
+holic,UA,Semantic base,Object / product,Semantic domain,Other,1,1
+holic,UA,Semantic base,Object / product,Semantic domain,Technology / Internet,5,3
+holic,UA,Semantic base,Person / social role,Semantic domain,Relationships / Sexuality,2,2
+holic,UA,Semantic base,Place / environment,Semantic domain,Education / Knowledge,1,1
+holic,UA,Semantic base,Place / environment,Semantic domain,Travel / Tourism,1,1
+holic,UA,Semantic base,Proper-name entity / brand,Semantic domain,Education / Knowledge,2,1
+holic,UA,Semantic base,Substance / material,Semantic domain,Food / Drink,71,9
+holic,UA,Semantic base,Substance / material,Semantic domain,Hobbies / Crafts,1,1
+holic,UA,Semantic base,Substance / material,Semantic domain,Sports / Fitness,2,2
+holic,UA,Semantic base,Technology / platform,Semantic domain,Technology / Internet,26,10
+holic,UA,Semantic base,Unclear / other,Semantic domain,Health / Psychology,1,1
+holic,UA,Semantic base,Unclear / other,Semantic domain,Politics / Public affairs,1,1

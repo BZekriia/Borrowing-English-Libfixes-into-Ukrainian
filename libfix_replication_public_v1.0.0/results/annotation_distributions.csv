@@ -1,0 +1,241 @@
+﻿Libfix,Language,Dimension,Category,Tokens,Distinct types,Token share,Type share
+gate,English,Grammatical base,Adjective,3,2,0.0034965034965034965,0.00796812749003984
+gate,English,Grammatical base,Noun — common,574,147,0.668997668997669,0.5856573705179283
+gate,English,Grammatical base,Noun — proper,241,91,0.28088578088578087,0.36254980079681276
+gate,English,Grammatical base,Other — bound form,2,2,0.002331002331002331,0.00796812749003984
+gate,English,Grammatical base,Other — multiple base,5,5,0.005827505827505828,0.0199203187250996
+gate,English,Grammatical base,Verb,33,4,0.038461538461538464,0.01593625498007968
+gate,English,Semantic domain,Business — corporate misconduct,39,9,0.045454545454545456,0.035856573705179286
+gate,English,Semantic domain,Corruption — public funds and procurement,15,9,0.017482517482517484,0.035856573705179286
+gate,English,Semantic domain,Culture — entertainment and celebrities,24,19,0.027972027972027972,0.07569721115537849
+gate,English,Semantic domain,Economics — finance and taxation,5,4,0.005827505827505828,0.01593625498007968
+gate,English,Semantic domain,Education — academia and plagiarism,2,2,0.002331002331002331,0.00796812749003984
+gate,English,Semantic domain,Environment — climate and ecology,5,5,0.005827505827505828,0.0199203187250996
+gate,English,Semantic domain,Healthcare — public health and medicine,3,3,0.0034965034965034965,0.01195219123505976
+gate,English,Semantic domain,Media — disinformation and conspiracies,53,5,0.06177156177156177,0.0199203187250996
+gate,English,Semantic domain,Media — journalism and reporting,44,18,0.05128205128205128,0.07171314741035857
+gate,English,Semantic domain,Military — defence and conflict,13,6,0.015151515151515152,0.02390438247011952
+gate,English,Semantic domain,Online culture — communities and harassment,144,8,0.16783216783216784,0.03187250996015936
+gate,English,Semantic domain,Other — identifiable controversy,2,2,0.002331002331002331,0.00796812749003984
+gate,English,Semantic domain,Politics — elections and campaigns,109,13,0.12703962703962704,0.05179282868525897
+gate,English,Semantic domain,Politics — governance and public office,139,67,0.16200466200466201,0.26693227091633465
+gate,English,Semantic domain,Politics — international relations,28,6,0.03263403263403263,0.02390438247011952
+gate,English,Semantic domain,Politics — personal and ethical conduct,14,10,0.016317016317016316,0.0398406374501992
+gate,English,Semantic domain,Religion — institutions and beliefs,1,1,0.0011655011655011655,0.00398406374501992
+gate,English,Semantic domain,Science — research and evidence,87,9,0.10139860139860139,0.035856573705179286
+gate,English,Semantic domain,Security — intelligence and surveillance,35,5,0.04079254079254079,0.0199203187250996
+gate,English,Semantic domain,Society — social and civil issues,8,7,0.009324009324009324,0.027888446215139442
+gate,English,Semantic domain,Sports — competition and governance,59,29,0.06876456876456877,0.11553784860557768
+gate,English,Semantic domain,Technology — products and platforms,24,9,0.027972027972027972,0.035856573705179286
+gate,English,Semantic domain,Unclear — evidence insufficient,5,5,0.005827505827505828,0.0199203187250996
+gate,English,Base referent,Anthroponym — given name,13,13,0.015151515151515152,0.05179282868525897
+gate,English,Base referent,Anthroponym — nickname,6,6,0.006993006993006993,0.02390438247011952
+gate,English,Base referent,Anthroponym — surname,60,28,0.06993006993006994,0.11155378486055777
+gate,English,Base referent,Appellative — abstract concept/field,147,28,0.17132867132867133,0.11155378486055777
+gate,English,Base referent,Appellative — activity/event,60,31,0.06993006993006994,0.12350597609561753
+gate,English,Base referent,Appellative — animal/natural entity,5,4,0.005827505827505828,0.01593625498007968
+gate,English,Base referent,Appellative — object/material,206,70,0.2400932400932401,0.2788844621513944
+gate,English,Base referent,Appellative — person/social role,155,14,0.18065268065268064,0.055776892430278883
+gate,English,Base referent,Ergonym — company/brand,7,4,0.008158508158508158,0.01593625498007968
+gate,English,Base referent,Ergonym — government institution,2,2,0.002331002331002331,0.00796812749003984
+gate,English,Base referent,Ergonym — media/platform,7,5,0.008158508158508158,0.0199203187250996
+gate,English,Base referent,Ergonym — other organisation,2,2,0.002331002331002331,0.00796812749003984
+gate,English,Base referent,Ergonym — sports club/team,2,2,0.002331002331002331,0.00796812749003984
+gate,English,Base referent,Named entity — event/document,2,1,0.002331002331002331,0.00398406374501992
+gate,English,Base referent,Named entity — fictional/media title,2,2,0.002331002331002331,0.00796812749003984
+gate,English,Base referent,Named entity — other named entity,5,2,0.005827505827505828,0.00796812749003984
+gate,English,Base referent,Named entity — product/model,1,1,0.0011655011655011655,0.00398406374501992
+gate,English,Base referent,Other base — adjective,3,2,0.0034965034965034965,0.00796812749003984
+gate,English,Base referent,Other base — bound form,1,1,0.0011655011655011655,0.00398406374501992
+gate,English,Base referent,Other base — multiple base,5,5,0.005827505827505828,0.0199203187250996
+gate,English,Base referent,Other base — verb,34,5,0.039627039627039624,0.0199203187250996
+gate,English,Base referent,Toponym — city/locality,3,3,0.0034965034965034965,0.01195219123505976
+gate,English,Base referent,Toponym — country,119,10,0.1386946386946387,0.0398406374501992
+gate,English,Base referent,Toponym — landmark/site,3,3,0.0034965034965034965,0.01195219123505976
+gate,English,Base referent,Toponym — region/natural feature,1,1,0.0011655011655011655,0.00398406374501992
+gate,English,Base referent,Unclear — referent,7,7,0.008158508158508158,0.027888446215139442
+gate,Ukrainian,Grammatical base,Adjective,4,1,0.0016941973739940702,0.004347826086956522
+gate,Ukrainian,Grammatical base,Noun — common,784,83,0.3320626853028378,0.36086956521739133
+gate,Ukrainian,Grammatical base,Noun — proper,1562,138,0.6615840745446845,0.6
+gate,Ukrainian,Grammatical base,Other — bound form,3,2,0.0012706480304955528,0.008695652173913044
+gate,Ukrainian,Grammatical base,Other — multiple base,4,4,0.0016941973739940702,0.017391304347826087
+gate,Ukrainian,Grammatical base,Unclear,1,1,0.00042354934349851756,0.004347826086956522
+gate,Ukrainian,Grammatical base,Verb,3,2,0.0012706480304955528,0.008695652173913044
+gate,Ukrainian,Semantic domain,Business — corporate misconduct,287,4,0.12155866158407455,0.017391304347826087
+gate,Ukrainian,Semantic domain,Corruption — public funds and procurement,55,14,0.023295213892418468,0.06086956521739131
+gate,Ukrainian,Semantic domain,Culture — entertainment and celebrities,19,5,0.008047437526471834,0.021739130434782608
+gate,Ukrainian,Semantic domain,Economics — finance and taxation,65,8,0.027530707327403644,0.034782608695652174
+gate,Ukrainian,Semantic domain,Education — academia and plagiarism,203,8,0.08598051673019907,0.034782608695652174
+gate,Ukrainian,Semantic domain,Energy — gas supply and contracts,5,1,0.0021177467174925877,0.004347826086956522
+gate,Ukrainian,Semantic domain,Environment — climate and ecology,9,5,0.0038119440914866584,0.021739130434782608
+gate,Ukrainian,Semantic domain,Healthcare — public health and medicine,4,3,0.0016941973739940702,0.013043478260869565
+gate,Ukrainian,Semantic domain,Media — disinformation and conspiracies,65,8,0.027530707327403644,0.034782608695652174
+gate,Ukrainian,Semantic domain,Media — journalism and reporting,21,9,0.008894536213468869,0.0391304347826087
+gate,Ukrainian,Semantic domain,Military — defence and conflict,54,4,0.022871664548919948,0.017391304347826087
+gate,Ukrainian,Semantic domain,Online culture — communities and harassment,16,2,0.006776789495976281,0.008695652173913044
+gate,Ukrainian,Semantic domain,Politics — elections and campaigns,85,6,0.03600169419737399,0.02608695652173913
+gate,Ukrainian,Semantic domain,Politics — governance and public office,273,89,0.1156289707750953,0.3869565217391304
+gate,Ukrainian,Semantic domain,Politics — international relations,166,12,0.07030919102075392,0.05217391304347826
+gate,Ukrainian,Semantic domain,Politics — personal and ethical conduct,23,5,0.009741634900465904,0.021739130434782608
+gate,Ukrainian,Semantic domain,Science — research and evidence,52,1,0.022024565861922914,0.004347826086956522
+gate,Ukrainian,Semantic domain,Security — intelligence and surveillance,887,18,0.3756882676831851,0.0782608695652174
+gate,Ukrainian,Semantic domain,Society — social and civil issues,11,7,0.004659042778483694,0.030434782608695653
+gate,Ukrainian,Semantic domain,Sports — competition and governance,43,22,0.018212621770436255,0.09565217391304348
+gate,Ukrainian,Semantic domain,Technology — products and platforms,18,9,0.007623888182973317,0.0391304347826087
+gate,Ukrainian,Base referent,Anthroponym — given name,31,8,0.013130029648454045,0.034782608695652174
+gate,Ukrainian,Base referent,Anthroponym — nickname,10,6,0.004235493434985175,0.02608695652173913
+gate,Ukrainian,Base referent,Anthroponym — shortened surname,2,2,0.0008470986869970351,0.008695652173913044
+gate,Ukrainian,Base referent,Anthroponym — surname,300,65,0.12706480304955528,0.2826086956521739
+gate,Ukrainian,Base referent,Anthroponym — unspecified,13,4,0.005506141465480729,0.017391304347826087
+gate,Ukrainian,Base referent,Appellative — abstract concept/field,298,22,0.12621770436255825,0.09565217391304348
+gate,Ukrainian,Base referent,Appellative — activity/event,34,10,0.014400677678949597,0.043478260869565216
+gate,Ukrainian,Base referent,Appellative — animal/natural entity,2,1,0.0008470986869970351,0.004347826086956522
+gate,Ukrainian,Base referent,Appellative — object/material,378,32,0.16010165184243966,0.1391304347826087
+gate,Ukrainian,Base referent,Appellative — person/social role,71,17,0.030072003388394747,0.07391304347826087
+gate,Ukrainian,Base referent,Ergonym — company/brand,6,5,0.0025412960609911056,0.021739130434782608
+gate,Ukrainian,Base referent,Ergonym — government institution,8,4,0.0033883947479881405,0.017391304347826087
+gate,Ukrainian,Base referent,Ergonym — media/platform,5,4,0.0021177467174925877,0.017391304347826087
+gate,Ukrainian,Base referent,Ergonym — other organisation,826,2,0.3498517577297755,0.008695652173913044
+gate,Ukrainian,Base referent,Ergonym — sports club/team,4,2,0.0016941973739940702,0.008695652173913044
+gate,Ukrainian,Base referent,Named entity — event/document,6,3,0.0025412960609911056,0.013043478260869565
+gate,Ukrainian,Base referent,Named entity — fictional/media title,1,1,0.00042354934349851756,0.004347826086956522
+gate,Ukrainian,Base referent,Named entity — product/model,6,3,0.0025412960609911056,0.013043478260869565
+gate,Ukrainian,Base referent,Named entity — programme/project,1,1,0.00042354934349851756,0.004347826086956522
+gate,Ukrainian,Base referent,Other base — adjective,5,2,0.0021177467174925877,0.008695652173913044
+gate,Ukrainian,Base referent,Other base — bound form,3,2,0.0012706480304955528,0.008695652173913044
+gate,Ukrainian,Base referent,Other base — multiple base,4,4,0.0016941973739940702,0.017391304347826087
+gate,Ukrainian,Base referent,Other base — verb,3,2,0.0012706480304955528,0.008695652173913044
+gate,Ukrainian,Base referent,Toponym — city/locality,27,11,0.011435832274459974,0.04782608695652174
+gate,Ukrainian,Base referent,Toponym — country,296,9,0.12537060567556121,0.0391304347826087
+gate,Ukrainian,Base referent,Toponym — landmark/site,9,5,0.0038119440914866584,0.021739130434782608
+gate,Ukrainian,Base referent,Toponym — region/natural feature,11,2,0.004659042778483694,0.008695652173913044
+gate,Ukrainian,Base referent,Unclear — referent,1,1,0.00042354934349851756,0.004347826086956522
+gate,Ukrainian,Formation status,Likely Ukrainian innovation,1437,126,0.6086404066073697,0.5478260869565217
+gate,Ukrainian,Formation status,Likely adapted borrowing,78,29,0.03303684879288437,0.12608695652173912
+gate,Ukrainian,Formation status,Translation / calque,129,4,0.054637865311308764,0.017391304347826087
+gate,Ukrainian,Formation status,Transliteration / adapted borrowing,662,59,0.2803896653960186,0.2565217391304348
+gate,Ukrainian,Formation status,Ukrainian innovation,22,9,0.009318085556967387,0.0391304347826087
+gate,Ukrainian,Formation status,Uncertain,33,7,0.01397712833545108,0.030434782608695653
+gate,Ukrainian,Formation status (type inventory),Likely Ukrainian innovation,,126,,0.5478260869565217
+gate,Ukrainian,Formation status (type inventory),Likely adapted borrowing,,27,,0.11739130434782609
+gate,Ukrainian,Formation status (type inventory),Translation / calque,,4,,0.017391304347826087
+gate,Ukrainian,Formation status (type inventory),Transliteration / adapted borrowing,,59,,0.2565217391304348
+gate,Ukrainian,Formation status (type inventory),Ukrainian innovation,,8,,0.034782608695652174
+gate,Ukrainian,Formation status (type inventory),Uncertain,,6,,0.02608695652173913
+holic,English,Grammatical base,Adjective,2,2,0.0006373486297004461,0.004901960784313725
+holic,English,Grammatical base,Noun — common,2475,270,0.7887189292543021,0.6617647058823529
+holic,English,Grammatical base,Noun — proper,93,77,0.029636711281070746,0.18872549019607843
+holic,English,Grammatical base,Other — bound form,269,22,0.08572339069471001,0.05392156862745098
+holic,English,Grammatical base,Other — multiple base,3,3,0.0009560229445506692,0.007352941176470588
+holic,English,Grammatical base,Verb,296,39,0.09432759719566602,0.09558823529411764
+holic,English,Semantic domain,Economics / Finance,6,5,0.0019120458891013384,0.012254901960784314
+holic,English,Semantic domain,Education / Knowledge,9,7,0.0028680688336520078,0.01715686274509804
+holic,English,Semantic domain,Environment / Sustainability,1,1,0.00031867431485022306,0.0024509803921568627
+holic,English,Semantic domain,Fashion / Beauty,46,26,0.014659018483110261,0.06372549019607843
+holic,English,Semantic domain,Food / Drink,358,59,0.11408540471637986,0.14460784313725492
+holic,English,Semantic domain,Health / Psychology,52,23,0.0165710643722116,0.056372549019607844
+holic,English,Semantic domain,Hobbies / Crafts,121,89,0.03855959209687699,0.2181372549019608
+holic,English,Semantic domain,Media / Culture,157,83,0.05003186743148502,0.2034313725490196
+holic,English,Semantic domain,Other,17,12,0.005417463352453792,0.029411764705882353
+holic,English,Semantic domain,Politics / Public affairs,5,4,0.0015933715742511153,0.00980392156862745
+holic,English,Semantic domain,Relationships / Sexuality,29,10,0.009241555130656469,0.024509803921568627
+holic,English,Semantic domain,Shopping / Consumerism,259,12,0.08253664754620778,0.029411764705882353
+holic,English,Semantic domain,Sports / Fitness,30,20,0.009560229445506692,0.049019607843137254
+holic,English,Semantic domain,Technology / Internet,61,45,0.019439133205863608,0.11029411764705882
+holic,English,Semantic domain,Travel / Tourism,15,8,0.004780114722753346,0.0196078431372549
+holic,English,Semantic domain,Work / Career,1972,9,0.6284257488846399,0.022058823529411766
+holic,English,Base referent,Anthroponym — full name,2,2,0.0006373486297004461,0.004901960784313725
+holic,English,Base referent,Anthroponym — given name,2,2,0.0006373486297004461,0.004901960784313725
+holic,English,Base referent,Anthroponym — nickname,4,4,0.0012746972594008922,0.00980392156862745
+holic,English,Base referent,Anthroponym — shortened surname,1,1,0.00031867431485022306,0.0024509803921568627
+holic,English,Base referent,Anthroponym — surname,6,6,0.0019120458891013384,0.014705882352941176
+holic,English,Base referent,Appellative — abstract concept/field,117,65,0.0372848948374761,0.15931372549019607
+holic,English,Base referent,Appellative — activity/event,2057,56,0.6555130656469088,0.13725490196078433
+holic,English,Base referent,Appellative — animal/natural entity,16,11,0.005098789037603569,0.02696078431372549
+holic,English,Base referent,Appellative — object/material,242,121,0.07711918419375398,0.2965686274509804
+holic,English,Base referent,Appellative — person/social role,36,12,0.011472275334608031,0.029411764705882353
+holic,English,Base referent,Appellative — place/environment,6,6,0.0019120458891013384,0.014705882352941176
+holic,English,Base referent,Ergonym — company/brand,17,16,0.005417463352453792,0.0392156862745098
+holic,English,Base referent,Ergonym — media/platform,16,10,0.005098789037603569,0.024509803921568627
+holic,English,Base referent,Named entity — event/document,1,1,0.00031867431485022306,0.0024509803921568627
+holic,English,Base referent,Named entity — fictional/media title,17,15,0.005417463352453792,0.03676470588235294
+holic,English,Base referent,Named entity — other named entity,2,2,0.0006373486297004461,0.004901960784313725
+holic,English,Base referent,Named entity — product/model,10,9,0.0031867431485022306,0.022058823529411766
+holic,English,Base referent,Other base — adjective,2,2,0.0006373486297004461,0.004901960784313725
+holic,English,Base referent,Other base — bound form,269,22,0.08572339069471001,0.05392156862745098
+holic,English,Base referent,Other base — multiple base,3,3,0.0009560229445506692,0.007352941176470588
+holic,English,Base referent,Other base — verb,296,39,0.09432759719566602,0.09558823529411764
+holic,English,Base referent,Toponym — city/locality,1,1,0.00031867431485022306,0.0024509803921568627
+holic,English,Base referent,Toponym — country,2,1,0.0006373486297004461,0.0024509803921568627
+holic,English,Base referent,Toponym — landmark/site,1,1,0.00031867431485022306,0.0024509803921568627
+holic,English,Base referent,Toponym — region/natural feature,6,3,0.0019120458891013384,0.007352941176470588
+holic,English,Base referent,Unclear — referent,6,4,0.0019120458891013384,0.00980392156862745
+holic,English,Semantic base,Abstract concept / value / state,63,31,0.020076481835564052,0.07598039215686274
+holic,English,Semantic base,Activity / behaviour,2361,102,0.7523900573613767,0.25
+holic,English,Semantic base,Animal / plant / other creature,18,13,0.0057361376673040155,0.031862745098039214
+holic,English,Semantic base,Media / content / information,88,41,0.02804333970681963,0.10049019607843138
+holic,English,Semantic base,Object / product,102,60,0.032504780114722756,0.14705882352941177
+holic,English,Semantic base,Person / social role,59,34,0.01880178457616316,0.08333333333333333
+holic,English,Semantic base,Place / environment,17,13,0.005417463352453792,0.031862745098039214
+holic,English,Semantic base,Proper-name entity / brand,27,25,0.008604206500956023,0.061274509803921566
+holic,English,Semantic base,Substance / material,367,67,0.11695347355003187,0.1642156862745098
+holic,English,Semantic base,Technology / platform,35,27,0.011153601019757807,0.0661764705882353
+holic,English,Semantic base,Unclear / other,1,1,0.00031867431485022306,0.0024509803921568627
+holic,Ukrainian,Grammatical base,Adjective,8,3,0.001889466225791214,0.03529411764705882
+holic,Ukrainian,Grammatical base,Noun — common,4154,63,0.9811053377420879,0.7411764705882353
+holic,Ukrainian,Grammatical base,Noun — proper,5,4,0.0011809163911195087,0.047058823529411764
+holic,Ukrainian,Grammatical base,Other — bound form,64,12,0.015115729806329713,0.1411764705882353
+holic,Ukrainian,Grammatical base,Other — multiple base,1,1,0.00023618327822390176,0.011764705882352941
+holic,Ukrainian,Grammatical base,Unclear,1,1,0.00023618327822390176,0.011764705882352941
+holic,Ukrainian,Grammatical base,Verb,1,1,0.00023618327822390176,0.011764705882352941
+holic,Ukrainian,Semantic domain,Economics / Finance,3,2,0.0007085498346717053,0.023529411764705882
+holic,Ukrainian,Semantic domain,Education / Knowledge,4,3,0.000944733112895607,0.03529411764705882
+holic,Ukrainian,Semantic domain,Environment / Sustainability,2,1,0.0004723665564478035,0.011764705882352941
+holic,Ukrainian,Semantic domain,Fashion / Beauty,42,4,0.009919697685403874,0.047058823529411764
+holic,Ukrainian,Semantic domain,Food / Drink,71,9,0.016769012753897024,0.10588235294117647
+holic,Ukrainian,Semantic domain,Health / Psychology,23,7,0.00543221539914974,0.08235294117647059
+holic,Ukrainian,Semantic domain,Hobbies / Crafts,18,6,0.004251299008030231,0.07058823529411765
+holic,Ukrainian,Semantic domain,Media / Culture,27,10,0.006376948512045347,0.11764705882352941
+holic,Ukrainian,Semantic domain,Other,1,1,0.00023618327822390176,0.011764705882352941
+holic,Ukrainian,Semantic domain,Politics / Public affairs,12,6,0.002834199338686821,0.07058823529411765
+holic,Ukrainian,Semantic domain,Relationships / Sexuality,97,3,0.02290977798771847,0.03529411764705882
+holic,Ukrainian,Semantic domain,Shopping / Consumerism,938,2,0.22153991497401984,0.023529411764705882
+holic,Ukrainian,Semantic domain,Sports / Fitness,7,5,0.0016532829475673122,0.058823529411764705
+holic,Ukrainian,Semantic domain,Technology / Internet,38,16,0.008974964572508267,0.18823529411764706
+holic,Ukrainian,Semantic domain,Travel / Tourism,6,4,0.0014170996693434106,0.047058823529411764
+holic,Ukrainian,Semantic domain,Work / Career,2945,6,0.6955597543693907,0.07058823529411765
+holic,Ukrainian,Base referent,Appellative — abstract concept/field,98,21,0.023145961265942372,0.24705882352941178
+holic,Ukrainian,Base referent,Appellative — activity/event,4008,21,0.9466225791213982,0.24705882352941178
+holic,Ukrainian,Base referent,Appellative — object/material,45,18,0.010628247520075578,0.21176470588235294
+holic,Ukrainian,Base referent,Appellative — person/social role,1,1,0.00023618327822390176,0.011764705882352941
+holic,Ukrainian,Base referent,Appellative — place/environment,1,1,0.00023618327822390176,0.011764705882352941
+holic,Ukrainian,Base referent,Ergonym — media/platform,2,2,0.0004723665564478035,0.023529411764705882
+holic,Ukrainian,Base referent,Named entity — product/model,1,1,0.00023618327822390176,0.011764705882352941
+holic,Ukrainian,Base referent,Named entity — programme/project,2,1,0.0004723665564478035,0.011764705882352941
+holic,Ukrainian,Base referent,Other base — adjective,8,3,0.001889466225791214,0.03529411764705882
+holic,Ukrainian,Base referent,Other base — bound form,64,12,0.015115729806329713,0.1411764705882353
+holic,Ukrainian,Base referent,Other base — multiple base,1,1,0.00023618327822390176,0.011764705882352941
+holic,Ukrainian,Base referent,Other base — verb,1,1,0.00023618327822390176,0.011764705882352941
+holic,Ukrainian,Base referent,Unclear — referent,2,2,0.0004723665564478035,0.023529411764705882
+holic,Ukrainian,Semantic base,Abstract concept / value / state,75,12,0.01771374586679263,0.1411764705882353
+holic,Ukrainian,Semantic base,Activity / behaviour,4010,23,0.947094945677846,0.27058823529411763
+holic,Ukrainian,Semantic base,Media / content / information,29,12,0.00684931506849315,0.1411764705882353
+holic,Ukrainian,Semantic base,Object / product,12,9,0.002834199338686821,0.10588235294117647
+holic,Ukrainian,Semantic base,Person / social role,2,2,0.0004723665564478035,0.023529411764705882
+holic,Ukrainian,Semantic base,Place / environment,2,2,0.0004723665564478035,0.023529411764705882
+holic,Ukrainian,Semantic base,Proper-name entity / brand,2,1,0.0004723665564478035,0.011764705882352941
+holic,Ukrainian,Semantic base,Substance / material,74,12,0.01747756258856873,0.1411764705882353
+holic,Ukrainian,Semantic base,Technology / platform,26,10,0.006140765233821445,0.11764705882352941
+holic,Ukrainian,Semantic base,Unclear / other,2,2,0.0004723665564478035,0.023529411764705882
+holic,Ukrainian,Formation status,Likely Ukrainian innovation,24,15,0.005668398677373642,0.17647058823529413
+holic,Ukrainian,Formation status,Likely adapted borrowing,19,8,0.004487482286254133,0.09411764705882353
+holic,Ukrainian,Formation status,Translation / calque,2963,11,0.6998110533774209,0.12941176470588237
+holic,Ukrainian,Formation status,Transliteration / adapted borrowing,1144,22,0.2701936702881436,0.25882352941176473
+holic,Ukrainian,Formation status,Ukrainian innovation,43,13,0.010155880963627776,0.15294117647058825
+holic,Ukrainian,Formation status,Uncertain,41,18,0.009683514407179971,0.21176470588235294
+holic,Ukrainian,Formation status (type inventory),Likely Ukrainian innovation,,15,,0.17647058823529413
+holic,Ukrainian,Formation status (type inventory),Likely adapted borrowing,,8,,0.09411764705882353
+holic,Ukrainian,Formation status (type inventory),Translation / calque,,10,,0.11764705882352941
+holic,Ukrainian,Formation status (type inventory),Transliteration / adapted borrowing,,22,,0.25882352941176473
+holic,Ukrainian,Formation status (type inventory),Ukrainian innovation,,12,,0.1411764705882353
+holic,Ukrainian,Formation status (type inventory),Uncertain,,18,,0.21176470588235294

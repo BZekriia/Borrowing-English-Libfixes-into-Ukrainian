@@ -1,0 +1,25 @@
+﻿Libfix,Language,Evidence basis,Excluded records
+gate,EN,Context-supported inference,1362
+gate,EN,Lexical evidence,538
+gate,EN,Lexical/context inference,740
+gate,EN,Reason not reliably recoverable,1450
+gate,EN,Target-like context; reason unresolved,52
+gate,UA,Context-supported inference,824
+gate,UA,Exact source-data match,53
+gate,UA,Lexical evidence,159
+gate,UA,Lexical/context inference,612
+gate,UA,Morphological inference,32
+gate,UA,Reason not reliably recoverable,924
+gate,UA,Target-like context; reason unresolved,35
+holic,EN,Context-supported inference,692
+holic,EN,Existing audit rationale,96
+holic,EN,Lexical evidence,2
+holic,EN,Lexical/context evidence,161
+holic,EN,Reason not reliably recoverable,513
+holic,EN,Target-like context; reason unresolved,398
+holic,UA,Context-supported inference,59
+holic,UA,Exact source-data match,130
+holic,UA,Existing audit rationale,473
+holic,UA,Lexical/context evidence,1
+holic,UA,Reason not reliably recoverable,16
+holic,UA,Target-like context; reason unresolved,87

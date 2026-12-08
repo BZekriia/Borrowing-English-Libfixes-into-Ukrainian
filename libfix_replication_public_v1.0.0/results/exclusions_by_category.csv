@@ -1,0 +1,24 @@
+﻿Libfix,Language,Reason category,Excluded records
+gate,EN,Context-related cleaning / unresolved,1502
+gate,EN,Model lexeme / variant,1
+gate,EN,Non-target name / title / handle,1907
+gate,EN,Unrelated lexical / technical item,732
+gate,UA,Context-related cleaning / unresolved,959
+gate,UA,Derivative / non-target construction,32
+gate,UA,Exact duplicate with retained counterpart,53
+gate,UA,Model lexeme / variant,5
+gate,UA,Non-target name / title / handle,1474
+gate,UA,Unrelated lexical / technical item,116
+holic,EN,Context-related cleaning / unresolved,911
+holic,EN,Metalinguistic / free-standing use,4
+holic,EN,Model lexeme / variant,186
+holic,EN,Non-target name / title / handle,693
+holic,EN,Other documented/inferred exclusion,3
+holic,EN,Unrelated lexical / technical item,65
+holic,UA,Context-related cleaning / unresolved,103
+holic,UA,Exact duplicate with retained counterpart,130
+holic,UA,Model lexeme / variant,70
+holic,UA,Non-target name / title / handle,275
+holic,UA,Other documented/inferred exclusion,79
+holic,UA,Tokenisation / unrelated string,108
+holic,UA,Unrelated lexical / technical item,1

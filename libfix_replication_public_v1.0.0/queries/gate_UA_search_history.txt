@@ -1,0 +1,6 @@
+Corpus: preloaded/uktenten22_rft2
+Subcorpus: -
+Initial query: [word="(?i).+(гейт|ґейт).*"]
+Final search history (verbatim export metadata):
+Query:[word="(?i).+(гейт|ґейт).*" & word!="(?i)(уотер|вотер)(гейт|ґейт).*" & word!="(?i)фарен(гейт|ґейт).*"];Negative filter:0 0>0 0 ( [word="Саутгейт"])|( [word="Саутгейта"])|( [word="Колгейт"])|( [word="Епплгейт"])|( [word="Спрінгейта"])|( [word="Гаррогейт"])|( [word="Хайгейт"])|( [word="Лангейт"])|( [word="Істгейт"])|( [word="Маргейт"])|( [word="Вестгейт"])|( [word="Херрогейт"])|( [word="Ньюгейт"])|( [word="Колгейт-Палмолів"])|( [word="Вудгейт"])|( [word="Еплгейт"])|( [word="Вінгейт"])|( [word="Батгейт"])|( [word="Саутґейт"])|( [word="Фармгейт"])|( [word="Рамсґейт"])|( [word="Спрингейта"])|( [word="Харрогейт"])|( [word="Олдгейт-Іст"])|( [word="Тауер-Гейтвей"])|( [word="Епплґейт"])|( [word="Вінгейта"])|( [word="Моргейт"])|( [word="Бішопсгейт"])|( [word="Саутґейта"])|( [word="Олдгейт"])|( [word="Б\.Гейтс"])|( [word="Рамсгейті"])|( [word="Ноттінг-гілл-гейт"]);Random sample:5000;Sort:word 0<0~0>0
+Retained export size before screening: 5000

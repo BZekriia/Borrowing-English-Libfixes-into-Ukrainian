@@ -1,0 +1,6 @@
+Corpus: preloaded/ententen21_tt31
+Subcorpus: -
+Initial query: [word="(?i).+gate" & tag="N.*"]
+Final search history (verbatim export metadata):
+Query:[word="(?i).+gate" & tag="N.*" & word!="(?i)watergate" & word!="(?i)delegate" & word!="(?i)aggregate"];Negative filter:0 0>0 0 ( [word="tailgate"])|( [word="frigate"])|( [word="surrogate"])|( [word="Harrogate"])|( [word="Seagate"])|( [word="Stargate"])|( [word="Southgate"])|( [word="Colgate"])|( [word="Westgate"])|( [word="Lionsgate"])|( [word="Applegate"])|( [word="Wingate"])|( [word="Highgate"])|( [word="Margate"])|( [word="Northgate"])|( [word="agate"])|( [word="Vulgate"])|( [word="Agate"])|( [word="Ashgate"])|( [word="Frigate"])|( [word="Tailgate"])|( [word="Ramsgate"])|( [word="Newgate"])|( [word="Reigate"])|( [word="Eastgate"])|( [word="legate"])|( [word="Holgate"])|( [word="Aldgate"])|( [word="Bathgate"])|( [word="Bishopsgate"])|( [word="Fugate"])|( [word="Sandgate"])|( [word="Canongate"])|( [word="Woodgate"])|( [word="ResearchGate"])|( [word="Surrogate"])|( [word="wastegate"])|( [word="liftgate"])|( [word="Ludgate"])|( [word="Legate"]);Random sample:5000;Sort:word 0<0~0>0
+Retained export size before screening: 5000

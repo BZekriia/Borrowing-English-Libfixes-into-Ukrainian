@@ -1,0 +1,5 @@
+Corpus: preloaded/ententen21_tt31
+Subcorpus: -
+Search history: Query:[word="(?i)(success|sound|travel|wander|journey|trip|space|tool|talk|conversat(ion|ional))[-–]?([ao][-–]?)?holics?"];Sort:word 0<0~0>0
+Reported hits: 245
+Exported lines: 245

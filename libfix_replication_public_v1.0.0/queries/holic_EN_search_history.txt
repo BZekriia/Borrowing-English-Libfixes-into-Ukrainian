@@ -1,0 +1,6 @@
+Corpus: preloaded/ententen21_tt31
+Subcorpus: -
+Initial query: [word="(?i).+holic" & tag="N.*"]
+Final search history (verbatim export metadata):
+Query:[word="(?i).+holic" & tag="N.*" & word!="(?i).*alcoholic" & word!="(?i).*catholic"];Negative filter:0 0>0 0 ( [word="melancholic"])|( [word="Melancholic"]);Random sample:5000;Sort:word 0<0~0>0
+Retained export size before screening: 5000

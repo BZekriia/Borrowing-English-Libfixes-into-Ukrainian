@@ -1,0 +1,6 @@
+Corpus: preloaded/uktenten22_rft2
+Subcorpus: -
+Initial query: [word="(?i).+(голік|ґолік).*"]
+Final search history (verbatim export metadata):
+Query:[word="(?i).+(голік|ґолік).*" & word!="(?i).*алко(голік|ґолік).*" & word!="(?i).*\.(голік|ґолік).*"];Random sample:5000;Sort:word 0<0~0>0
+Retained export size before screening: 5000
